@@ -1,0 +1,1501 @@
+feedback_id,order_id,customer_id,rating,feedback_text,feedback_category,sentiment,feedback_date
+918874,882083749,51833636,4,Very happy with the service!,Customer Service,Positive,2023-06-18
+2313608,9487956261,62600289,5,"Excellent quality, will buy again!",Product Quality,Positive,2023-07-25
+9790734,2840314717,26432512,5,"Excellent quality, will buy again!",Customer Service,Positive,2023-06-27
+9979648,7238138072,32929817,1,I had a bad experience.,Product Quality,Negative,2024-08-26
+2730040,9325920156,59110513,3,Not worth the price I paid.,Product Quality,Negative,2024-10-12
+9261384,1048784963,58942207,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-09-07
+893979,8963522960,11143197,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-11-02
+9674103,871734663,93321933,4,The product met my expectations.,App Experience,Neutral,2024-06-03
+7671091,9997994965,13796199,5,Very happy with the service!,Customer Service,Positive,2023-12-27
+6030761,5077327994,243838,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-08-01
+4852044,5153146875,31156674,4,"Average experience, could improve.",App Experience,Neutral,2023-06-06
+5700999,6756007265,80850753,4,"Average experience, could improve.",Product Quality,Neutral,2023-07-27
+4598422,6755367585,54057428,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-09-03
+8086906,3271726381,44050697,5,Highly recommended!,Product Quality,Positive,2024-03-15
+9089143,5216555041,30188374,1,I had a bad experience.,Delivery,Negative,2024-03-03
+9317307,9274842886,69761993,3,"It was okay, nothing special.",Delivery,Neutral,2023-11-15
+1712363,3429671763,21481338,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-03-26
+5058986,8531683720,85747175,3,Customer service was not helpful.,Product Quality,Negative,2024-10-25
+3383383,173709007,43034188,3,The product met my expectations.,Product Quality,Neutral,2023-10-09
+7897801,7456822422,81822935,4,"Average experience, could improve.",Customer Service,Neutral,2023-12-08
+984672,3995348964,44828791,5,Great prices and fast delivery!,App Experience,Positive,2024-06-03
+7567102,5130246751,87641623,4,"It was okay, nothing special.",Customer Service,Neutral,2023-05-08
+5430121,5340575011,77015367,5,Will definitely order again.,Delivery,Positive,2023-09-28
+662031,7178188501,3786105,3,Not worth the price I paid.,App Experience,Negative,2024-04-18
+1977420,7970608721,60385293,4,Customer service was very helpful.,Customer Service,Positive,2024-01-31
+6613978,5434328922,67340606,3,The order was incorrect.,Delivery,Negative,2024-02-08
+6271615,4942714391,25294147,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2024-01-19
+3731240,609838437,54619715,3,The product met my expectations.,Delivery,Neutral,2023-12-13
+7538534,7729557529,59252433,3,"Average experience, could improve.",App Experience,Neutral,2024-09-24
+8141675,5521273487,6992801,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-05-18
+6363264,6779895105,64535602,5,Items were in perfect condition.,Delivery,Positive,2024-09-10
+8188900,3602554049,65815155,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-07-28
+1465594,6390653932,83597876,2,Very disappointed with the quality.,Customer Service,Negative,2023-05-19
+5685266,6117979297,79206969,4,Great prices and fast delivery!,Delivery,Positive,2023-12-23
+4435315,3492935177,3660263,5,Very fresh and well-packaged.,Customer Service,Positive,2024-03-24
+1990660,7028582657,36578947,1,Taste was not as expected.,Product Quality,Negative,2024-11-01
+9306000,3299603042,77614510,4,The product met my expectations.,Customer Service,Neutral,2024-06-17
+8851535,4525287277,74174956,3,Taste was not as expected.,Customer Service,Negative,2023-06-29
+7532031,169867835,59545278,4,Good selection of products.,Customer Service,Positive,2023-08-16
+1782995,343300311,37095171,4,"Overall good experience, thank you!",Product Quality,Positive,2024-08-04
+2103248,9696598689,7288562,1,Very disappointed with the quality.,Product Quality,Negative,2023-08-24
+337769,9611327860,6335221,1,The order was incorrect.,Product Quality,Negative,2024-04-07
+7898352,9347571484,29562072,3,I had a bad experience.,Product Quality,Negative,2024-11-02
+4065309,2116712588,24043135,3,"It was okay, nothing special.",Delivery,Neutral,2023-11-11
+8415081,6659747528,43034188,3,Items were missing from my order.,Delivery,Negative,2024-09-28
+6265719,8546631319,10541231,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-10-30
+5389697,1149293318,43459807,3,Not worth the price I paid.,Delivery,Negative,2023-11-25
+1432881,9979010790,13465850,4,Very fresh and well-packaged.,Delivery,Positive,2024-02-13
+1299237,4076039325,27604184,5,"Overall good experience, thank you!",Customer Service,Positive,2024-08-12
+5820841,6373867899,66655397,5,Great prices and fast delivery!,Delivery,Positive,2023-11-08
+5290636,804881381,44269569,4,"Average experience, could improve.",Customer Service,Neutral,2024-05-26
+384801,7601638642,32426778,1,Very disappointed with the quality.,Delivery,Negative,2024-09-10
+4927084,2366866840,99772709,4,Very fresh and well-packaged.,App Experience,Positive,2023-04-22
+575957,2843642858,46208150,4,Highly recommended!,Delivery,Positive,2024-03-14
+4219934,3447085029,188838,3,"It was okay, nothing special.",App Experience,Neutral,2023-04-25
+277772,4168839407,12088552,4,Good selection of products.,Product Quality,Positive,2023-04-06
+4822708,5655369002,19091057,2,Product was damaged during delivery.,Delivery,Negative,2023-08-25
+4421485,7169974633,59110513,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-10-16
+9496117,4741574337,40841791,4,"Overall good experience, thank you!",Customer Service,Positive,2024-02-09
+6198175,9877212995,30065862,1,Customer service was not helpful.,Delivery,Negative,2024-05-04
+775467,8916648395,8138417,4,The product met my expectations.,Delivery,Neutral,2023-07-15
+9561182,7401889152,15733078,3,"Average experience, could improve.",Delivery,Neutral,2024-09-20
+9494479,9870956079,39423691,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-10-26
+1622017,5239439928,67908555,4,"Average experience, could improve.",App Experience,Neutral,2023-08-25
+2088819,6905293278,97259564,3,"It was okay, nothing special.",Delivery,Neutral,2024-06-16
+9877604,1565942558,40858753,2,The packaging was poor.,App Experience,Negative,2024-08-04
+3356696,8426465860,88045094,1,The order was incorrect.,App Experience,Negative,2024-02-29
+3369095,6683347454,34697768,3,Product was damaged during delivery.,Delivery,Negative,2023-05-25
+5788491,1241631129,3897936,4,Good selection of products.,Customer Service,Positive,2024-04-26
+171872,262562615,12059049,3,Taste was not as expected.,Delivery,Negative,2023-04-09
+7056145,2406325099,31718565,3,Not worth the price I paid.,Product Quality,Negative,2023-11-13
+5568145,6045698170,666589,5,Great prices and fast delivery!,Delivery,Positive,2024-01-24
+1247723,1687314172,82425179,4,Good selection of products.,App Experience,Positive,2024-03-13
+1687980,5937934264,90346920,5,Highly recommended!,App Experience,Positive,2024-09-11
+1482144,646676955,93018527,4,Customer service was very helpful.,Customer Service,Positive,2023-11-09
+2311904,613578154,53974737,2,Delivery was late and I was unhappy.,Customer Service,Negative,2024-08-03
+8693785,4435459085,76830090,4,The product met my expectations.,Customer Service,Neutral,2023-08-19
+7565757,3777009463,25829710,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-09-01
+1884910,2015702046,46828932,4,"It was okay, nothing special.",Customer Service,Neutral,2023-05-17
+8017624,2450770184,45323391,3,"Average experience, could improve.",App Experience,Neutral,2023-08-11
+5489330,1840475676,27971619,5,"Excellent quality, will buy again!",Customer Service,Positive,2024-05-27
+3369900,9047534059,41647393,3,"It was okay, nothing special.",Product Quality,Neutral,2023-12-08
+8676486,4243307535,8886587,2,Not worth the price I paid.,Customer Service,Negative,2024-07-04
+4603850,8922741261,22133362,4,Customer service was very helpful.,Delivery,Positive,2024-08-11
+5135582,3567610983,1816969,5,Very fresh and well-packaged.,Customer Service,Positive,2023-08-19
+1985991,7662188403,35554129,4,The product met my expectations.,Product Quality,Neutral,2023-05-09
+6314356,6976835753,29973346,4,Good selection of products.,Customer Service,Positive,2024-02-22
+5744159,8619571588,31456752,3,Taste was not as expected.,Customer Service,Negative,2024-01-17
+3502561,934908369,53299455,1,The order was incorrect.,Delivery,Negative,2024-08-15
+9491660,2818967815,74212242,4,"It was okay, nothing special.",Delivery,Neutral,2024-04-08
+2115852,939966106,42012717,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-05-02
+7622825,9503407492,29272253,4,Very happy with the service!,App Experience,Positive,2023-08-25
+7171637,6931094066,17159117,3,"Average experience, could improve.",Product Quality,Neutral,2023-11-15
+324284,8273236145,85763665,3,"Average experience, could improve.",Delivery,Neutral,2024-09-02
+5063494,2295700159,83023956,4,Customer service was very helpful.,App Experience,Positive,2024-03-11
+6489246,3098655541,69908484,5,Will definitely order again.,Delivery,Positive,2023-05-06
+8315550,3808010352,23126356,5,Great prices and fast delivery!,Customer Service,Positive,2024-02-17
+171231,5173951989,43990799,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-11-11
+4220793,1774096863,60656482,4,"Average experience, could improve.",Customer Service,Neutral,2023-06-13
+7289033,2070762702,34761418,4,"Excellent quality, will buy again!",Product Quality,Positive,2023-10-04
+3931686,9107923488,85354059,4,Very happy with the service!,Delivery,Positive,2023-11-20
+4276956,4758632331,34853377,4,Very happy with the service!,App Experience,Positive,2023-09-06
+4886279,626433439,41640262,1,Delivery was late and I was unhappy.,Product Quality,Negative,2024-02-17
+3283908,2382595056,76377003,4,Good selection of products.,App Experience,Positive,2023-12-09
+7297221,2501516144,88252625,3,"Average experience, could improve.",Customer Service,Neutral,2024-10-01
+9708237,2827266949,93675757,5,Very happy with the service!,Delivery,Positive,2024-09-17
+2387908,9581592141,64562786,3,The order was incorrect.,Customer Service,Negative,2024-01-22
+2043914,9419789569,8733344,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-07-17
+9547102,3236748462,58111297,2,Very disappointed with the quality.,Delivery,Negative,2024-06-26
+8855501,4627342297,88843865,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-08-28
+4020070,2447983559,99772709,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-10-03
+3971008,580528836,91550885,4,The product met my expectations.,Product Quality,Neutral,2023-10-20
+4140403,2548125971,7228206,4,"Average experience, could improve.",Customer Service,Neutral,2023-11-05
+4147602,2433646621,82770142,5,Items were in perfect condition.,Customer Service,Positive,2024-11-03
+7500804,8895501673,15066187,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-07-11
+7503579,7995971909,1342184,3,The product met my expectations.,Product Quality,Neutral,2023-05-08
+9165530,6421427812,21948041,4,"It was okay, nothing special.",Product Quality,Neutral,2023-10-05
+5094948,9246993674,21701991,5,Good selection of products.,Product Quality,Positive,2023-11-10
+4669199,1354097448,98687927,4,"Excellent quality, will buy again!",Product Quality,Positive,2023-06-21
+4749029,577458306,94165062,4,"It was okay, nothing special.",Product Quality,Neutral,2023-10-03
+695372,6161193691,55693909,4,Good selection of products.,App Experience,Positive,2023-05-30
+1322588,1297341963,70230254,3,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-07-28
+2446092,9924696305,43367112,5,Great prices and fast delivery!,Delivery,Positive,2023-04-30
+9298983,3660010934,83577942,1,Not worth the price I paid.,Delivery,Negative,2024-01-31
+4956264,336832815,10769994,5,Items were in perfect condition.,Customer Service,Positive,2023-12-09
+5863550,1967283733,15796277,5,"Overall good experience, thank you!",Product Quality,Positive,2023-08-01
+5259898,7671357353,16420489,4,The product met my expectations.,Product Quality,Neutral,2024-02-18
+3745303,259772553,2566268,3,"Average experience, could improve.",Product Quality,Neutral,2023-09-27
+2563916,5712516128,11503405,1,I had a bad experience.,Product Quality,Negative,2023-07-14
+5592151,5965281449,17597449,4,Great prices and fast delivery!,Delivery,Positive,2023-06-26
+3769570,2819297954,5540556,5,"Excellent quality, will buy again!",App Experience,Positive,2024-04-07
+4023586,8917116859,91562028,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2024-07-05
+7451512,2458349464,99714944,2,Product was damaged during delivery.,Product Quality,Negative,2023-04-06
+4523289,5482913265,88324928,4,"Average experience, could improve.",App Experience,Neutral,2024-08-08
+7746441,5132792285,19080489,4,The product met my expectations.,App Experience,Neutral,2024-04-10
+5185084,3525336030,89998489,4,The product met my expectations.,Delivery,Neutral,2023-04-12
+7406288,3259266120,35049420,4,"It was okay, nothing special.",Delivery,Neutral,2024-07-08
+1220602,8100291984,54885705,3,Items were missing from my order.,App Experience,Negative,2023-08-21
+4017146,5184568404,93507573,2,Delivery was late and I was unhappy.,Customer Service,Negative,2024-03-27
+6959173,3946852375,96253172,3,Customer service was not helpful.,Product Quality,Negative,2024-07-04
+6115336,7248479077,31940833,4,Very happy with the service!,Product Quality,Positive,2023-09-23
+4751485,3972788794,67708491,5,Items were in perfect condition.,App Experience,Positive,2024-03-26
+7906809,3499440849,3638834,3,The product met my expectations.,Delivery,Neutral,2023-10-10
+2214877,5174370629,31156674,3,Customer service was not helpful.,App Experience,Negative,2024-07-09
+895480,2120411967,6867315,5,Will definitely order again.,Customer Service,Positive,2023-12-21
+659804,4380367305,8955057,4,"It was okay, nothing special.",App Experience,Neutral,2024-04-08
+8255813,5393373590,5712468,4,"It was okay, nothing special.",Customer Service,Neutral,2024-09-27
+5267320,599772156,35358395,2,Delivery was late and I was unhappy.,Delivery,Negative,2023-03-24
+1510834,8382437838,46185579,2,Not worth the price I paid.,Customer Service,Negative,2024-05-30
+2811451,365104159,19581959,3,Taste was not as expected.,App Experience,Negative,2023-11-27
+6098728,9358248664,75213636,4,Great prices and fast delivery!,Customer Service,Positive,2023-12-20
+9500005,640960551,34237583,4,The product met my expectations.,App Experience,Neutral,2023-06-09
+782871,7697315553,49769532,4,"Overall good experience, thank you!",App Experience,Positive,2023-12-10
+3728661,3588229485,29973346,2,I had a bad experience.,App Experience,Negative,2024-08-01
+5554126,1578150657,32054313,2,The order was incorrect.,Delivery,Negative,2024-10-16
+7380970,6006693867,24496983,3,Product was damaged during delivery.,Delivery,Negative,2023-07-14
+5220047,6033660622,65618148,2,Product was damaged during delivery.,Product Quality,Negative,2023-04-12
+51332,7510849424,82585664,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-03-08
+2310479,6856986497,3421258,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-02-19
+3584525,6309784337,26250082,2,Delivery was late and I was unhappy.,Delivery,Negative,2024-05-06
+855787,9497014025,79764458,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-11-03
+7068080,1209202931,29451600,5,Very happy with the service!,Product Quality,Positive,2023-06-27
+6004196,8065774615,35705377,3,"It was okay, nothing special.",Delivery,Neutral,2023-12-12
+7321410,3722869004,66140659,4,The product met my expectations.,Product Quality,Neutral,2023-07-20
+1159860,3810280204,84361534,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-10-26
+6112415,2719670578,95382317,5,Good selection of products.,Delivery,Positive,2024-09-04
+5390765,597447215,39957741,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-09-04
+3123642,8045941430,67829645,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-05-24
+5396591,7781884407,90666073,4,Very fresh and well-packaged.,App Experience,Positive,2024-08-11
+1549671,5103721089,5135207,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-08-21
+7800038,3317293496,76917159,1,Not worth the price I paid.,Delivery,Negative,2024-02-13
+3130596,812386333,72605638,1,Not worth the price I paid.,Customer Service,Negative,2024-09-18
+4523234,6645415772,64906311,4,Will definitely order again.,Delivery,Positive,2024-07-02
+6051768,7380913411,49869358,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-06-07
+1365646,5527612319,14632090,4,Great prices and fast delivery!,Customer Service,Positive,2024-09-12
+5603065,9177283950,33472376,3,"Average experience, could improve.",Product Quality,Neutral,2023-08-25
+7701760,3349267712,85354059,4,The product met my expectations.,Customer Service,Neutral,2023-09-25
+626555,5862535621,76850859,4,Customer service was very helpful.,Customer Service,Positive,2024-01-03
+3954704,7988504487,8164639,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-05-14
+5387189,7456610316,74231111,2,Items were missing from my order.,Customer Service,Negative,2024-07-03
+3196456,9310630290,64162093,3,The order was incorrect.,Customer Service,Negative,2023-10-04
+7508312,9667675052,40871915,5,Great prices and fast delivery!,App Experience,Positive,2023-09-29
+1048884,1334996274,11493380,5,Very happy with the service!,Customer Service,Positive,2023-07-10
+8661092,7678251499,17805991,2,Taste was not as expected.,Product Quality,Negative,2023-04-23
+2346852,4579251445,1507408,4,"It was okay, nothing special.",Delivery,Neutral,2023-08-28
+1518503,4696656818,28458746,2,The order was incorrect.,Product Quality,Negative,2023-04-11
+247644,1016410657,32830199,3,"It was okay, nothing special.",Delivery,Neutral,2023-11-01
+4261875,2802699236,83262890,3,Items were missing from my order.,Customer Service,Negative,2024-05-08
+7873851,9421270813,26844216,3,Items were missing from my order.,Product Quality,Negative,2024-04-22
+6514172,4981424948,79628054,4,Items were in perfect condition.,App Experience,Positive,2024-10-13
+635640,6284076508,74179536,1,Very disappointed with the quality.,Delivery,Negative,2024-07-19
+2800449,9475167773,48418662,2,Delivery was late and I was unhappy.,App Experience,Negative,2023-07-24
+4508836,9863502398,31619915,4,"Excellent quality, will buy again!",Product Quality,Positive,2023-12-19
+2380071,7232049635,79916464,4,Very happy with the service!,App Experience,Positive,2023-03-25
+5246542,3962007460,93458307,3,Not worth the price I paid.,Delivery,Negative,2024-07-31
+1047169,3321905621,37759707,2,Taste was not as expected.,Product Quality,Negative,2024-10-19
+108019,869629562,31831843,4,"Average experience, could improve.",Product Quality,Neutral,2023-05-05
+6487583,3438127101,59141605,4,The product met my expectations.,Product Quality,Neutral,2023-11-27
+1925543,5360755658,68341636,4,Very happy with the service!,App Experience,Positive,2023-06-22
+5412857,6443285614,2400009,4,The product met my expectations.,Delivery,Neutral,2023-08-29
+2084296,9370915142,95372766,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-10-28
+4908971,9171564499,24896263,5,"Overall good experience, thank you!",Delivery,Positive,2023-12-04
+8362169,992895707,18259715,4,Will definitely order again.,Customer Service,Positive,2023-05-14
+8641510,9958423263,47503133,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2024-03-15
+8946007,1913299658,84377964,5,Will definitely order again.,Product Quality,Positive,2023-12-25
+2547480,8102675591,51119088,5,Highly recommended!,Customer Service,Positive,2024-02-03
+4029981,2706229594,81337068,4,Highly recommended!,Product Quality,Positive,2024-10-04
+5647020,2536833157,19067680,3,"It was okay, nothing special.",Delivery,Neutral,2023-05-08
+8695298,7031115362,27878182,4,Highly recommended!,App Experience,Positive,2024-10-25
+5634256,3285378238,66943324,4,"Average experience, could improve.",App Experience,Neutral,2024-08-15
+6378461,3367452972,61020,3,"It was okay, nothing special.",App Experience,Neutral,2024-08-31
+3539036,3043364543,21597477,4,"It was okay, nothing special.",Delivery,Neutral,2023-07-25
+5178227,3375735380,93735495,5,Will definitely order again.,Customer Service,Positive,2024-06-15
+3387790,8615999186,96001315,1,Items were missing from my order.,Delivery,Negative,2024-09-08
+1065233,4498769995,84275450,5,Customer service was very helpful.,Delivery,Positive,2024-01-23
+1847636,4632975114,92409489,5,Very fresh and well-packaged.,App Experience,Positive,2023-05-15
+2881441,7822329516,79742293,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-11-19
+4858018,6355378227,67092149,4,"Overall good experience, thank you!",Customer Service,Positive,2023-08-11
+2999062,1736713150,46741896,2,The packaging was poor.,App Experience,Negative,2024-01-07
+8338096,7906789850,32006907,1,Product was damaged during delivery.,Customer Service,Negative,2024-10-08
+3533710,2245476104,8628482,5,Will definitely order again.,App Experience,Positive,2023-06-01
+2389284,8031946454,31923338,5,Highly recommended!,App Experience,Positive,2023-08-29
+3189045,736115661,55971849,4,"Average experience, could improve.",Customer Service,Neutral,2023-05-22
+1870724,1441735184,41181125,3,"It was okay, nothing special.",Customer Service,Neutral,2024-10-31
+9343709,5678676134,76917159,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-09-21
+1330308,2973976544,96795047,4,"Overall good experience, thank you!",Product Quality,Positive,2024-09-19
+7514619,3209732414,87335844,3,The product met my expectations.,Customer Service,Neutral,2024-04-18
+9285230,8065436106,5763963,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-01-22
+2866024,2976477423,57213543,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-08-17
+1204524,7533431274,23984022,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-08-11
+9688416,2695448838,47274329,1,Items were missing from my order.,Customer Service,Negative,2023-06-11
+3563092,1288695184,46885873,4,Great prices and fast delivery!,Delivery,Positive,2023-10-03
+7654661,4884845960,34156884,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-09-05
+4136028,5809441378,51872499,5,Customer service was very helpful.,Product Quality,Positive,2024-07-29
+3619827,7509195875,42723554,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2023-11-26
+4629325,1947080315,54837637,1,Customer service was not helpful.,Product Quality,Negative,2023-10-09
+6245963,2668915104,19180962,4,Will definitely order again.,Customer Service,Positive,2023-12-01
+2146818,7930373606,13494314,4,Highly recommended!,App Experience,Positive,2023-08-09
+3410299,140980199,27504517,3,"Average experience, could improve.",Customer Service,Neutral,2024-03-05
+2204382,2171816966,92404798,4,Very fresh and well-packaged.,Customer Service,Positive,2024-01-30
+2970671,7683813608,99707100,3,"Average experience, could improve.",Delivery,Neutral,2023-06-06
+6698770,1945536198,44557943,4,The product met my expectations.,Customer Service,Neutral,2023-05-03
+7811505,9282982332,97873848,2,Very disappointed with the quality.,App Experience,Negative,2024-09-12
+923591,3729771871,79592021,4,Great prices and fast delivery!,App Experience,Positive,2023-11-10
+450610,1712832927,5228136,4,Customer service was very helpful.,Delivery,Positive,2024-03-16
+7089200,4352870279,60620291,4,"Average experience, could improve.",App Experience,Neutral,2024-07-23
+157996,2638683222,2457734,2,Very disappointed with the quality.,Product Quality,Negative,2024-10-30
+711303,1767778760,67729191,1,Not worth the price I paid.,Delivery,Negative,2023-04-14
+5791997,6124624375,26844216,4,The product met my expectations.,Delivery,Neutral,2024-09-12
+1521011,7154956248,22112867,4,Items were in perfect condition.,Product Quality,Positive,2023-07-17
+1460075,3948498236,35402531,2,Not worth the price I paid.,Delivery,Negative,2024-08-30
+377737,1506599381,77345018,5,Customer service was very helpful.,App Experience,Positive,2024-09-18
+6463680,1444371693,9274874,4,Good selection of products.,Customer Service,Positive,2023-05-06
+998290,6497069610,52672659,3,The product met my expectations.,Delivery,Neutral,2024-04-10
+7754881,2708441500,23286884,3,"Average experience, could improve.",App Experience,Neutral,2024-01-12
+2882544,7217049550,24137201,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-07-11
+8741505,2330986566,29941225,5,Good selection of products.,Customer Service,Positive,2023-03-26
+3289580,4674132573,98444183,5,Items were in perfect condition.,Delivery,Positive,2024-10-21
+7618966,42332130,70363568,3,"Average experience, could improve.",Customer Service,Neutral,2024-10-17
+1186611,1991135167,46699982,1,Items were missing from my order.,Delivery,Negative,2023-12-19
+6134638,6310535397,21461764,1,Taste was not as expected.,Customer Service,Negative,2023-05-26
+1672142,1762287720,94404245,4,Very happy with the service!,Customer Service,Positive,2024-08-30
+59148,9871546057,39418109,1,Delivery was late and I was unhappy.,Product Quality,Negative,2024-05-12
+625997,5834861324,84826389,2,The packaging was poor.,App Experience,Negative,2023-07-04
+7059559,4825878367,46717997,2,Product was damaged during delivery.,Delivery,Negative,2024-10-07
+4341712,9172888683,71956734,1,The order was incorrect.,App Experience,Negative,2024-06-18
+7750286,740245864,45659330,4,Good selection of products.,Delivery,Positive,2023-05-18
+1503251,5004974422,83660688,5,Great prices and fast delivery!,Customer Service,Positive,2023-07-03
+5211244,2815855636,38808614,3,Customer service was not helpful.,App Experience,Negative,2023-07-28
+5808553,3412702479,86479284,4,"Overall good experience, thank you!",App Experience,Positive,2023-12-24
+9467403,5056125341,26040510,5,Very fresh and well-packaged.,App Experience,Positive,2023-05-23
+4159082,5489184758,49529811,3,I had a bad experience.,Product Quality,Negative,2024-03-15
+1960132,4113927200,53782978,4,Will definitely order again.,Delivery,Positive,2023-05-19
+3081099,9171116867,87107263,4,The product met my expectations.,Customer Service,Neutral,2023-10-22
+3496086,1690831615,20625627,4,Items were in perfect condition.,Product Quality,Positive,2023-05-25
+5180990,8859147707,78394303,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-03-29
+2934013,7784811086,53332493,4,"Excellent quality, will buy again!",Product Quality,Positive,2024-09-07
+9876858,4374285559,53399500,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-09-02
+5641062,343239069,41439103,1,Very disappointed with the quality.,Delivery,Negative,2024-02-12
+4731537,271744331,47274329,3,"It was okay, nothing special.",App Experience,Neutral,2023-08-21
+8079269,915473142,53636086,5,Good selection of products.,App Experience,Positive,2024-05-30
+5975783,2761855959,81541985,4,"Overall good experience, thank you!",App Experience,Positive,2023-10-24
+2083582,4157869967,49617892,3,Product was damaged during delivery.,Product Quality,Negative,2023-05-05
+3001571,4425450216,40192266,5,Very fresh and well-packaged.,Product Quality,Positive,2023-06-11
+2566002,6031122324,28603182,1,Customer service was not helpful.,Customer Service,Negative,2024-06-25
+6324886,5630323534,98218863,5,Very fresh and well-packaged.,Delivery,Positive,2024-03-08
+7716158,2653966619,52428250,5,Great prices and fast delivery!,Product Quality,Positive,2024-07-12
+1889158,5004539711,73933840,3,"It was okay, nothing special.",Delivery,Neutral,2023-07-28
+742663,139417019,75566105,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-07-09
+8492311,971081962,73428596,4,Good selection of products.,Customer Service,Positive,2024-08-29
+9478618,556665455,32500305,4,Good selection of products.,Delivery,Positive,2024-02-08
+8748002,1041536174,93018527,2,Product was damaged during delivery.,Delivery,Negative,2023-06-15
+2685179,168804744,25128143,4,"Excellent quality, will buy again!",Delivery,Positive,2023-10-28
+9295609,604050223,29689766,5,"Excellent quality, will buy again!",App Experience,Positive,2024-04-18
+5245175,2531932780,91500615,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-07-16
+5071299,8177907004,60757351,3,"It was okay, nothing special.",Product Quality,Neutral,2024-01-08
+9176018,8213018419,16640907,3,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-04-10
+502262,2808133351,11071601,4,"Average experience, could improve.",Product Quality,Neutral,2023-12-03
+2182656,4138526838,33871107,3,The order was incorrect.,App Experience,Negative,2023-10-25
+3146820,2206269404,96009692,5,Highly recommended!,App Experience,Positive,2024-05-16
+3233069,1375867721,4862761,1,Customer service was not helpful.,Delivery,Negative,2024-07-15
+1415598,1092990139,85476508,3,Not worth the price I paid.,App Experience,Negative,2024-10-01
+8643386,1580021952,30317733,5,Customer service was very helpful.,App Experience,Positive,2024-10-24
+5836719,3018086191,76359458,1,Items were missing from my order.,App Experience,Negative,2024-02-07
+5146498,1712456261,90448312,3,The product met my expectations.,Product Quality,Neutral,2023-10-15
+8026028,8173258734,20835909,4,Highly recommended!,App Experience,Positive,2023-11-03
+3982677,8782031586,23982977,4,"Overall good experience, thank you!",Delivery,Positive,2024-06-19
+3386806,3667250123,7728406,2,Very disappointed with the quality.,Product Quality,Negative,2024-03-04
+327126,5351526726,75892474,5,Good selection of products.,Delivery,Positive,2023-03-28
+3041233,2219192870,41155125,3,"It was okay, nothing special.",App Experience,Neutral,2024-01-18
+1671005,3998829973,44149982,2,Delivery was late and I was unhappy.,Customer Service,Negative,2023-10-10
+763327,1793817443,68661619,4,The product met my expectations.,Delivery,Neutral,2023-11-15
+1841197,9936118648,54885705,2,I had a bad experience.,App Experience,Negative,2024-03-04
+6309008,769731596,97825663,5,Very fresh and well-packaged.,Product Quality,Positive,2024-10-10
+8080342,5153395650,94033330,3,The order was incorrect.,Product Quality,Negative,2023-03-23
+1527070,7527936057,63971358,2,I had a bad experience.,App Experience,Negative,2023-12-10
+5026119,4104732514,35156679,2,Very disappointed with the quality.,Delivery,Negative,2024-06-13
+6426351,1661854320,79169760,1,Items were missing from my order.,Product Quality,Negative,2024-09-28
+7946912,3889721330,44269569,4,Great prices and fast delivery!,Customer Service,Positive,2024-05-16
+4843887,2356580295,4597433,4,The product met my expectations.,Customer Service,Neutral,2023-08-21
+3371369,8572946020,41168392,3,Items were missing from my order.,Customer Service,Negative,2024-04-26
+1137648,6791931269,38133873,1,Items were missing from my order.,App Experience,Negative,2024-07-05
+6123876,6109792602,20148223,1,Delivery was late and I was unhappy.,Delivery,Negative,2023-09-13
+2971389,243819964,98225598,2,Not worth the price I paid.,Product Quality,Negative,2023-12-03
+3366792,9104077642,18199057,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-10-24
+7209690,2066843639,69516494,3,Taste was not as expected.,Product Quality,Negative,2024-05-25
+2977989,39405769,24621386,4,Highly recommended!,Product Quality,Positive,2023-04-07
+3244890,7637625389,13122744,2,Customer service was not helpful.,Product Quality,Negative,2023-10-15
+8939811,7812276711,67465084,2,The packaging was poor.,Product Quality,Negative,2023-03-25
+8050235,1182120536,4386273,5,Great prices and fast delivery!,App Experience,Positive,2024-05-26
+9869482,8981940261,31537100,2,Very disappointed with the quality.,Customer Service,Negative,2024-05-24
+9843205,4461788759,79895967,5,Will definitely order again.,Customer Service,Positive,2024-04-23
+2808252,2211459584,73869823,5,Will definitely order again.,App Experience,Positive,2023-12-25
+8486730,8764776130,32054313,1,I had a bad experience.,Product Quality,Negative,2023-12-14
+9884263,3136508414,13585482,4,The product met my expectations.,Delivery,Neutral,2024-07-22
+5872422,7579506101,72366758,5,Customer service was very helpful.,Product Quality,Positive,2023-04-06
+814679,2558680592,68475914,5,Great prices and fast delivery!,Delivery,Positive,2023-05-31
+7389650,1785558780,18986315,3,Customer service was not helpful.,Delivery,Negative,2024-06-28
+5438484,8124075720,46741896,4,Highly recommended!,Delivery,Positive,2024-10-11
+7834463,5471255539,15391556,5,Great prices and fast delivery!,Customer Service,Positive,2023-05-31
+1313671,997535715,21409946,5,Good selection of products.,App Experience,Positive,2023-03-27
+4515869,63363146,16410155,5,Customer service was very helpful.,Product Quality,Positive,2023-07-12
+7585061,6399568661,82594354,5,"Excellent quality, will buy again!",App Experience,Positive,2023-12-17
+8293964,9656230693,40305293,5,Good selection of products.,Delivery,Positive,2023-04-16
+8681426,1643011737,32585389,5,Items were in perfect condition.,Product Quality,Positive,2024-07-14
+3565149,32604190,51503088,2,Not worth the price I paid.,Delivery,Negative,2023-12-08
+8384019,5148599328,28350645,2,I had a bad experience.,Customer Service,Negative,2024-05-07
+3410468,3450790653,87266831,1,Customer service was not helpful.,Product Quality,Negative,2023-08-27
+1176001,689310626,69416782,2,Very disappointed with the quality.,Delivery,Negative,2024-10-01
+8726995,6947225582,89051578,4,Items were in perfect condition.,Customer Service,Positive,2024-04-03
+769039,2521042570,28394354,2,The packaging was poor.,Customer Service,Negative,2024-05-17
+3707503,10161194,63238941,3,"Average experience, could improve.",Product Quality,Neutral,2023-12-24
+553172,8217899522,18465047,4,"Average experience, could improve.",App Experience,Neutral,2024-10-08
+9691887,8257032403,17805991,3,"Average experience, could improve.",App Experience,Neutral,2024-09-18
+492875,6074743537,32797235,5,"Excellent quality, will buy again!",Product Quality,Positive,2024-09-12
+3148730,7282397914,97825663,3,"Average experience, could improve.",App Experience,Neutral,2024-07-14
+9664520,8701531535,52613657,1,Delivery was late and I was unhappy.,Delivery,Negative,2024-09-03
+6807331,2404804990,81757554,4,Very fresh and well-packaged.,Product Quality,Positive,2023-12-24
+1199866,8914775994,68985290,4,"Overall good experience, thank you!",Product Quality,Positive,2024-02-13
+5337734,2979246068,61763552,3,"Average experience, could improve.",Delivery,Neutral,2024-02-23
+2944984,1416102774,92245432,5,"Excellent quality, will buy again!",Customer Service,Positive,2024-04-27
+2438008,5953376503,79169760,5,Customer service was very helpful.,Customer Service,Positive,2024-05-25
+4988262,4548721519,93018527,2,The packaging was poor.,Customer Service,Negative,2024-08-20
+4399563,1008158736,62971413,5,Highly recommended!,Customer Service,Positive,2024-06-10
+5068589,4338327693,93617659,3,"It was okay, nothing special.",Delivery,Neutral,2024-05-19
+2240470,7706841114,68016312,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-02-27
+7511717,2064484752,89995124,3,The product met my expectations.,Customer Service,Neutral,2024-05-07
+6340020,1039229544,93730857,4,The product met my expectations.,Customer Service,Neutral,2024-08-10
+5824130,5927472701,93563435,5,"Excellent quality, will buy again!",App Experience,Positive,2024-01-12
+2172966,3874644184,49152878,4,"It was okay, nothing special.",Delivery,Neutral,2024-06-23
+7644958,293770293,45066676,4,"Excellent quality, will buy again!",Customer Service,Positive,2023-09-20
+3249148,9908301442,57967753,3,The product met my expectations.,Delivery,Neutral,2023-06-10
+718730,4601205399,97111069,4,Highly recommended!,App Experience,Positive,2023-07-14
+1793007,1073466441,42465414,4,Customer service was very helpful.,Delivery,Positive,2023-05-30
+5486644,9730765358,82708090,2,Taste was not as expected.,Product Quality,Negative,2023-08-20
+6684472,6083333956,45028365,1,Items were missing from my order.,App Experience,Negative,2023-03-27
+7429066,649220272,67696145,3,Not worth the price I paid.,Product Quality,Negative,2023-09-23
+8730252,8638163868,87718744,2,Items were missing from my order.,Delivery,Negative,2023-06-07
+5094022,1197715978,625395,4,Great prices and fast delivery!,App Experience,Positive,2023-11-12
+7148726,4631387671,86704661,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-10-08
+3303921,4224014067,85218071,2,Delivery was late and I was unhappy.,Product Quality,Negative,2023-05-15
+1693544,4901288364,44723662,5,"Overall good experience, thank you!",Customer Service,Positive,2023-07-31
+7402766,8183491568,85074810,1,Product was damaged during delivery.,App Experience,Negative,2023-09-15
+7787113,3640952655,50105174,5,Highly recommended!,Delivery,Positive,2023-06-01
+4285730,4160230443,87889031,4,"Average experience, could improve.",Product Quality,Neutral,2024-04-15
+7842448,1370661468,64795608,5,Customer service was very helpful.,App Experience,Positive,2023-09-27
+919987,1295268290,70168151,4,"It was okay, nothing special.",App Experience,Neutral,2024-02-16
+505569,964698323,81763298,2,The packaging was poor.,App Experience,Negative,2024-09-30
+7676494,353571238,60561655,4,Good selection of products.,Product Quality,Positive,2024-01-01
+1473618,2656326203,92356639,4,Great prices and fast delivery!,App Experience,Positive,2023-11-16
+1882628,8813470284,57537308,5,Highly recommended!,Delivery,Positive,2024-01-04
+5022964,2276505075,12769552,5,Great prices and fast delivery!,App Experience,Positive,2024-07-05
+6384262,3971098657,90919603,4,Good selection of products.,Customer Service,Positive,2024-05-26
+1930153,4136019599,74179536,4,"Excellent quality, will buy again!",App Experience,Positive,2024-03-23
+974086,4645792703,24043135,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-12-04
+5195829,9830788650,87160527,5,"Excellent quality, will buy again!",Customer Service,Positive,2023-07-07
+3939292,5928657526,22076522,3,Delivery was late and I was unhappy.,App Experience,Negative,2023-10-14
+8019607,9639033064,20314691,4,Customer service was very helpful.,Product Quality,Positive,2024-08-15
+4876692,609162117,85233498,4,The product met my expectations.,Customer Service,Neutral,2023-09-23
+2414365,9237289778,70168151,2,The order was incorrect.,App Experience,Negative,2024-05-29
+4533038,4750086089,97259564,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-08-16
+2038929,335575667,32929817,1,Product was damaged during delivery.,App Experience,Negative,2023-09-07
+654537,7435895360,77217240,4,The product met my expectations.,Delivery,Neutral,2024-09-04
+3490538,665402174,51557673,3,"Average experience, could improve.",Delivery,Neutral,2024-04-16
+1398922,5956863364,24821281,3,Not worth the price I paid.,Customer Service,Negative,2024-02-20
+9701188,9658669384,29664214,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-09-06
+4292385,1058749075,51592174,4,Will definitely order again.,Delivery,Positive,2023-08-26
+2193982,9272166174,53292177,5,Customer service was very helpful.,Delivery,Positive,2023-07-27
+7131756,4338197132,66310963,4,Customer service was very helpful.,Customer Service,Positive,2024-10-11
+3669283,7474651061,63238941,4,Highly recommended!,Delivery,Positive,2023-06-09
+6981223,4204069161,31576845,5,Customer service was very helpful.,Customer Service,Positive,2023-08-16
+9387680,8644734267,23348269,2,I had a bad experience.,Delivery,Negative,2023-10-12
+1241527,8146956033,44888581,3,Very disappointed with the quality.,Customer Service,Negative,2024-08-10
+761648,1557893814,75244116,2,Product was damaged during delivery.,Delivery,Negative,2024-04-02
+4229076,551343632,59840071,5,Customer service was very helpful.,App Experience,Positive,2024-02-20
+5554616,8322543480,34668988,3,The product met my expectations.,Delivery,Neutral,2024-09-27
+29533,4142963293,34567918,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-11-03
+9024060,1669690997,62600289,3,Taste was not as expected.,Product Quality,Negative,2023-12-25
+3796945,2023020278,44477365,1,Product was damaged during delivery.,Product Quality,Negative,2023-06-14
+4035300,888938572,12695670,3,The order was incorrect.,Product Quality,Negative,2023-04-02
+2940619,2341242955,8228843,2,Not worth the price I paid.,Customer Service,Negative,2024-01-12
+6926602,2963187161,91448742,4,Good selection of products.,Customer Service,Positive,2024-06-18
+1318827,6081974624,79764458,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-03-19
+2865376,3963207709,99893898,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-01-04
+7669334,2715902884,67711384,1,Not worth the price I paid.,Delivery,Negative,2024-08-27
+1952733,8194578267,74313592,4,"Average experience, could improve.",Customer Service,Neutral,2023-10-11
+3469284,734744305,60698094,4,Great prices and fast delivery!,Customer Service,Positive,2024-06-08
+4049457,238484255,73869823,2,Product was damaged during delivery.,App Experience,Negative,2024-04-11
+4715968,8340761903,53640286,3,"Average experience, could improve.",Product Quality,Neutral,2023-11-27
+1731482,8781520615,85519349,4,The product met my expectations.,Delivery,Neutral,2024-04-14
+9714963,1149676745,6247821,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-10-20
+8417158,5574588218,48281892,1,The packaging was poor.,Customer Service,Negative,2024-06-28
+4099835,9774193601,19523014,4,"Overall good experience, thank you!",Customer Service,Positive,2023-05-30
+415485,9989636336,191616,3,Delivery was late and I was unhappy.,Product Quality,Negative,2024-05-24
+3534065,7074219396,36737539,2,The order was incorrect.,Customer Service,Negative,2024-05-04
+2629752,9362226645,28428852,4,Will definitely order again.,Product Quality,Positive,2024-05-12
+8504990,6314310505,42272393,3,"Average experience, could improve.",Delivery,Neutral,2024-02-16
+9561520,4063689432,6025470,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-10-14
+6585928,1402916311,14275043,5,Good selection of products.,Customer Service,Positive,2024-04-23
+6765832,6595898122,67896836,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-07-13
+930170,4314105605,34787383,5,Great prices and fast delivery!,Delivery,Positive,2024-07-12
+2978291,3697242439,99361865,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-10-15
+1252726,6821938492,90346920,4,"Overall good experience, thank you!",Delivery,Positive,2023-09-06
+4005842,8978231928,73799927,4,Great prices and fast delivery!,App Experience,Positive,2024-10-30
+8679133,6065607924,91868185,4,Will definitely order again.,Product Quality,Positive,2024-05-08
+3961292,9457576236,80800079,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-11-29
+600642,7667555396,13796199,4,"It was okay, nothing special.",Customer Service,Neutral,2024-02-03
+6589068,5320995509,81932548,4,Great prices and fast delivery!,Customer Service,Positive,2023-06-12
+936864,5195999941,52757321,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-07-19
+9785308,9690050839,55803572,4,The product met my expectations.,App Experience,Neutral,2024-01-13
+1665925,4473658819,376144,3,The packaging was poor.,Customer Service,Negative,2023-12-05
+3275204,9144790321,15808945,3,Product was damaged during delivery.,Delivery,Negative,2023-04-17
+8775121,2403547563,59677346,4,The product met my expectations.,Customer Service,Neutral,2024-05-20
+1675649,274530126,35278126,3,Not worth the price I paid.,App Experience,Negative,2023-04-08
+5787492,8726185624,57505804,3,Very disappointed with the quality.,Customer Service,Negative,2024-09-25
+8894946,5073549838,75082508,4,"Average experience, could improve.",Product Quality,Neutral,2024-04-28
+4425750,7104489974,47618810,3,The product met my expectations.,Product Quality,Neutral,2023-06-28
+1418143,9516720368,97466783,5,Great prices and fast delivery!,App Experience,Positive,2024-04-04
+9020278,7004560997,81994445,5,Customer service was very helpful.,Delivery,Positive,2024-09-20
+1509526,9416522701,7551173,1,Items were missing from my order.,Delivery,Negative,2024-01-22
+2274190,8354866000,80696046,2,The order was incorrect.,Product Quality,Negative,2024-02-15
+4723875,2655613624,46623192,5,"Excellent quality, will buy again!",Product Quality,Positive,2024-06-26
+947,8875605037,93867669,1,Customer service was not helpful.,App Experience,Negative,2023-09-27
+356447,6654736751,45804389,1,Very disappointed with the quality.,Delivery,Negative,2023-04-25
+3789341,9039053330,82425179,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-08-16
+4532968,6458765046,83348353,1,Customer service was not helpful.,Product Quality,Negative,2023-06-29
+1869090,5647827263,96171594,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-05-07
+5035286,6417774057,22800586,2,Very disappointed with the quality.,Customer Service,Negative,2024-03-06
+534626,4495916529,57662767,5,Great prices and fast delivery!,Customer Service,Positive,2023-04-01
+9464738,110303417,57566548,4,Good selection of products.,Customer Service,Positive,2024-05-24
+8963236,9300178512,26936578,3,The product met my expectations.,Customer Service,Neutral,2023-07-25
+5005454,2209259378,86995126,4,"It was okay, nothing special.",Customer Service,Neutral,2023-12-23
+5220732,2483565595,21701991,5,"Overall good experience, thank you!",Delivery,Positive,2023-03-24
+2538635,5145256852,57770044,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-09-10
+6916189,5470875365,55042740,3,"Delivery was fine, but the product could be better.",App Experience,Neutral,2024-03-31
+3719505,8446065263,79773912,5,Good selection of products.,Delivery,Positive,2023-11-15
+6532844,9964671001,79591237,4,"Overall good experience, thank you!",Delivery,Positive,2024-03-14
+7249025,4324086468,68486301,1,The order was incorrect.,Customer Service,Negative,2024-02-25
+9337137,5574765914,89619421,5,Items were in perfect condition.,Delivery,Positive,2024-10-25
+2601837,9582674091,34237583,4,"It was okay, nothing special.",Delivery,Neutral,2024-08-16
+9416879,7659532788,22112867,3,The product met my expectations.,Delivery,Neutral,2024-02-01
+5396870,1611921781,48776805,4,Great prices and fast delivery!,Customer Service,Positive,2023-06-01
+6861653,9927474026,94137242,4,The product met my expectations.,Product Quality,Neutral,2023-03-28
+9473991,1254195766,60399360,5,Great prices and fast delivery!,Customer Service,Positive,2023-12-21
+6687072,6940411801,59009727,5,"Excellent quality, will buy again!",Delivery,Positive,2023-07-01
+5343582,2802653261,9987182,2,The packaging was poor.,Customer Service,Negative,2024-10-07
+3470106,5630957897,69925688,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-06-18
+7506730,1564649286,77869660,3,The order was incorrect.,Customer Service,Negative,2023-12-06
+8562721,9833179291,90372221,3,Taste was not as expected.,App Experience,Negative,2023-05-04
+5752697,6388618916,96511007,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-01-26
+7023379,6964586050,4597433,1,Delivery was late and I was unhappy.,Delivery,Negative,2024-08-04
+4088993,4215602937,66499992,5,"Overall good experience, thank you!",Delivery,Positive,2023-10-04
+2249681,6965716176,12851610,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-04-13
+2953364,8533110341,10524732,3,The product met my expectations.,Delivery,Neutral,2023-06-14
+6694483,8234021674,41073776,4,"It was okay, nothing special.",Customer Service,Neutral,2024-01-29
+7302984,8820606892,8395343,5,Good selection of products.,App Experience,Positive,2023-04-13
+3963629,5243163885,19275474,3,The product met my expectations.,Delivery,Neutral,2023-05-19
+895557,4076279641,89476734,2,Very disappointed with the quality.,Delivery,Negative,2023-07-12
+2467868,1249797614,54797119,2,Not worth the price I paid.,Customer Service,Negative,2024-06-27
+6262953,9307961643,82322028,3,The order was incorrect.,Delivery,Negative,2024-04-24
+293761,2480611325,30823988,3,"It was okay, nothing special.",Product Quality,Neutral,2024-02-25
+3944704,9046226901,38728779,5,Items were in perfect condition.,App Experience,Positive,2024-02-28
+8458237,2948696008,51872499,2,Customer service was not helpful.,Customer Service,Negative,2024-04-10
+4455314,2603584546,41811800,2,Delivery was late and I was unhappy.,App Experience,Negative,2024-05-21
+7645524,1143489067,21432404,3,The packaging was poor.,Customer Service,Negative,2023-09-14
+8241448,210693801,71235336,3,Product was damaged during delivery.,Customer Service,Negative,2024-08-21
+3239235,4142209897,44557943,3,Not worth the price I paid.,Delivery,Negative,2023-09-07
+5345306,8168056170,45700473,4,"Average experience, could improve.",Delivery,Neutral,2023-08-28
+8109035,2556317798,29562072,5,"Excellent quality, will buy again!",Customer Service,Positive,2023-09-14
+868833,962864152,24357425,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-07-19
+8221210,4635228647,6459100,4,Very happy with the service!,Delivery,Positive,2023-08-27
+2675938,6808771388,88739922,3,Not worth the price I paid.,Customer Service,Negative,2024-04-29
+5305725,1929002406,67538982,3,Customer service was not helpful.,Delivery,Negative,2023-12-25
+9371226,6832610950,77811864,1,Delivery was late and I was unhappy.,Customer Service,Negative,2023-09-01
+7245923,6706793332,6247821,2,I had a bad experience.,Delivery,Negative,2024-10-09
+6113964,7777975083,92098757,4,Very fresh and well-packaged.,Delivery,Positive,2024-06-24
+4382991,3052167498,92636025,5,Will definitely order again.,Product Quality,Positive,2023-07-24
+1736546,2461936988,14428954,5,"Overall good experience, thank you!",App Experience,Positive,2023-07-20
+3715026,970377475,48167795,5,Will definitely order again.,Delivery,Positive,2024-09-03
+5694919,5218488175,57833505,5,Great prices and fast delivery!,Customer Service,Positive,2024-01-03
+7669095,7690500286,35349582,5,Customer service was very helpful.,Customer Service,Positive,2024-07-12
+8075474,3398014747,87823209,5,Very fresh and well-packaged.,Customer Service,Positive,2023-06-15
+9348855,7190610535,59094034,3,"It was okay, nothing special.",Delivery,Neutral,2024-03-22
+4442482,6988011282,74212242,4,"Overall good experience, thank you!",Product Quality,Positive,2024-10-30
+5762971,2231942521,15931134,3,Delivery was late and I was unhappy.,Customer Service,Negative,2023-12-24
+2423659,3947164241,95768401,4,Items were in perfect condition.,App Experience,Positive,2024-11-04
+8375675,2442453181,16543242,1,Taste was not as expected.,App Experience,Negative,2023-03-26
+5807954,1112110363,98625898,5,Customer service was very helpful.,Delivery,Positive,2024-01-20
+6796349,3094439783,95873651,4,The product met my expectations.,Customer Service,Neutral,2023-11-30
+8250165,9339629293,79478655,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-05-28
+8635005,8093366865,29451600,1,The packaging was poor.,Customer Service,Negative,2024-10-16
+6782753,4466839873,8361353,4,"Excellent quality, will buy again!",Customer Service,Positive,2023-12-09
+140755,440721658,9450435,1,Very disappointed with the quality.,App Experience,Negative,2023-05-05
+51560,7216524192,72605638,3,Customer service was not helpful.,Customer Service,Negative,2024-09-01
+7868009,6532953824,93924203,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-11-02
+3857057,243077069,46623192,3,The packaging was poor.,Delivery,Negative,2024-04-25
+6630115,1757159071,59094034,1,The packaging was poor.,App Experience,Negative,2024-03-13
+366387,7570986632,45166203,4,Good selection of products.,Delivery,Positive,2023-05-17
+4273988,9232350528,4055790,4,"Excellent quality, will buy again!",App Experience,Positive,2023-10-03
+8542883,3984353474,17681645,3,The packaging was poor.,Delivery,Negative,2024-05-19
+6577644,6115465612,12338529,3,The product met my expectations.,App Experience,Neutral,2023-09-28
+8774877,6844277478,47577193,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-08-28
+441802,4283803308,4543215,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-12-08
+5279688,1884811437,24988999,4,Highly recommended!,Product Quality,Positive,2023-03-21
+8125083,3356214803,66655397,2,Not worth the price I paid.,Customer Service,Negative,2024-06-08
+5584340,8666314034,21697638,3,Customer service was not helpful.,Product Quality,Negative,2023-04-21
+8156234,7292898570,26285589,5,Customer service was very helpful.,Customer Service,Positive,2024-09-05
+1832641,1746921111,56604077,4,"It was okay, nothing special.",App Experience,Neutral,2024-08-28
+1183305,2644609220,97825663,2,Delivery was late and I was unhappy.,Product Quality,Negative,2024-05-22
+4078784,3202903413,12507907,1,Taste was not as expected.,Customer Service,Negative,2023-08-04
+1874247,6164820061,91789216,3,"Average experience, could improve.",App Experience,Neutral,2023-05-26
+515450,7558107764,50968312,4,Great prices and fast delivery!,Customer Service,Positive,2024-03-13
+1410361,4538825340,45700739,4,"Average experience, could improve.",Delivery,Neutral,2024-04-05
+7608543,3514036230,84937877,2,The order was incorrect.,Customer Service,Negative,2023-07-11
+9617089,3644704128,39717448,5,Highly recommended!,App Experience,Positive,2024-06-01
+7465998,6519941559,29902416,5,Will definitely order again.,App Experience,Positive,2024-05-10
+5441493,6652395897,60904312,3,Not worth the price I paid.,App Experience,Negative,2024-07-11
+3117627,1823348306,92604392,1,Delivery was late and I was unhappy.,Product Quality,Negative,2023-06-27
+4358399,3843689992,3730316,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-10-13
+999440,4399099668,44050697,3,"Average experience, could improve.",Delivery,Neutral,2023-06-18
+2675002,9667072962,50781611,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-04-11
+9438059,2331582000,6637282,3,"Average experience, could improve.",Product Quality,Neutral,2024-03-16
+595801,5626601040,19091057,4,Very fresh and well-packaged.,Product Quality,Positive,2024-02-26
+8273824,1577703194,25641500,1,Not worth the price I paid.,Delivery,Negative,2024-04-28
+9243996,8292554686,80833965,2,Very disappointed with the quality.,App Experience,Negative,2024-03-27
+8111799,9057909300,9738801,2,Items were missing from my order.,App Experience,Negative,2024-01-17
+3193693,828017545,12622901,4,Will definitely order again.,App Experience,Positive,2024-03-12
+504583,8214544415,56780331,4,Customer service was very helpful.,App Experience,Positive,2023-12-28
+1323031,3516204561,64562786,3,The product met my expectations.,Customer Service,Neutral,2023-09-09
+2165856,7307977336,95858939,3,"Average experience, could improve.",Delivery,Neutral,2023-09-02
+2933091,4002407580,59398136,3,Items were missing from my order.,Product Quality,Negative,2023-11-17
+8588485,5059907679,65963876,5,"Excellent quality, will buy again!",Product Quality,Positive,2024-04-18
+6548273,69932727,83236183,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-08-28
+1074882,4062815570,98152679,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-02-24
+5614682,2122832513,55028958,1,Customer service was not helpful.,Customer Service,Negative,2024-02-17
+1618754,7812364366,25081012,2,Taste was not as expected.,Product Quality,Negative,2023-08-26
+1233739,3960980694,52417972,5,Good selection of products.,Customer Service,Positive,2024-06-21
+3934685,9121393476,57896058,4,"It was okay, nothing special.",Product Quality,Neutral,2023-08-01
+9287401,1183906926,60385293,3,Customer service was not helpful.,Product Quality,Negative,2023-12-29
+8580872,2976493998,820740,5,Very happy with the service!,Delivery,Positive,2024-10-26
+9959366,2577208156,86995126,3,Product was damaged during delivery.,Product Quality,Negative,2024-10-08
+5791538,698439139,75038062,4,The product met my expectations.,Customer Service,Neutral,2024-09-07
+1228177,3727289407,10225164,3,"Average experience, could improve.",Customer Service,Neutral,2024-06-17
+7700925,6190907327,64151769,4,"Overall good experience, thank you!",Customer Service,Positive,2023-11-03
+8258208,387311360,70221073,4,"Average experience, could improve.",Delivery,Neutral,2023-08-07
+3558916,6894204435,10700664,4,"Average experience, could improve.",Customer Service,Neutral,2023-06-17
+1523690,6933011590,21658322,2,Delivery was late and I was unhappy.,Customer Service,Negative,2023-08-01
+6817054,3922539531,10048910,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-09-24
+426070,1222236371,88517890,2,The packaging was poor.,Customer Service,Negative,2024-08-15
+817730,343050015,72263318,3,Customer service was not helpful.,Delivery,Negative,2023-04-21
+1054815,252964377,89531595,4,Good selection of products.,Customer Service,Positive,2024-05-31
+2719090,9970545044,22931642,1,Not worth the price I paid.,App Experience,Negative,2023-08-08
+5556530,7962511808,60371334,5,Highly recommended!,App Experience,Positive,2024-02-11
+4110927,7662682121,1562083,3,Delivery was late and I was unhappy.,Delivery,Negative,2024-09-12
+7949582,1912293606,49433260,5,"Excellent quality, will buy again!",Customer Service,Positive,2024-07-17
+7831309,176509722,65221572,3,"Average experience, could improve.",App Experience,Neutral,2023-10-16
+5866547,9122210530,15066187,4,"Excellent quality, will buy again!",Product Quality,Positive,2024-01-18
+5709899,4784760589,97111069,3,Very disappointed with the quality.,Customer Service,Negative,2024-03-21
+6405074,2885541999,40275138,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-09-13
+7657807,3596318350,59398136,3,The product met my expectations.,Customer Service,Neutral,2024-10-13
+1340997,5164162918,96903782,5,Very fresh and well-packaged.,Product Quality,Positive,2023-11-18
+5727820,5309699078,81584486,3,Items were missing from my order.,App Experience,Negative,2023-08-02
+7074464,5281459433,85519349,3,"It was okay, nothing special.",Product Quality,Neutral,2024-10-10
+6436332,6932431317,79206969,3,Taste was not as expected.,Customer Service,Negative,2024-07-16
+6620149,8087519921,90246977,1,I had a bad experience.,Customer Service,Negative,2023-10-19
+9463819,8854320668,67918495,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-11-17
+249410,6585436114,65895091,3,"Delivery was fine, but the product could be better.",App Experience,Neutral,2024-03-13
+1873791,6385452188,38875754,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-06-04
+7658175,4015289878,72489544,4,"Average experience, could improve.",Product Quality,Neutral,2024-03-22
+9535741,9423261830,17597449,1,Product was damaged during delivery.,Customer Service,Negative,2023-08-24
+7820768,8969304162,43052303,2,The packaging was poor.,Customer Service,Negative,2023-10-12
+2889415,1142004448,73735548,4,Very happy with the service!,Product Quality,Positive,2024-06-05
+8346180,7498092418,50968312,2,Very disappointed with the quality.,App Experience,Negative,2023-10-12
+5635953,7256212429,28350645,4,The product met my expectations.,App Experience,Neutral,2024-03-16
+6795405,2725513934,54799731,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-10-07
+7776543,8047899303,11254582,2,Not worth the price I paid.,Product Quality,Negative,2023-09-28
+4497261,3825468344,81337068,4,The product met my expectations.,Product Quality,Neutral,2023-04-09
+1348186,4262338791,72089140,4,Highly recommended!,App Experience,Positive,2024-10-17
+8267419,2889700050,84848018,4,"Average experience, could improve.",Delivery,Neutral,2024-04-30
+6445544,7672827556,70589930,4,The product met my expectations.,Customer Service,Neutral,2023-07-01
+8008163,9318325652,89986926,3,"Average experience, could improve.",Customer Service,Neutral,2024-04-12
+9353375,3164922639,74230420,4,"It was okay, nothing special.",Customer Service,Neutral,2024-05-05
+1773233,7454643275,18229949,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-07-14
+8602869,7263454149,13760839,3,Customer service was not helpful.,Customer Service,Negative,2023-10-14
+7789018,1860491452,99893898,5,Great prices and fast delivery!,App Experience,Positive,2024-04-18
+6894950,576571858,26285589,3,The order was incorrect.,App Experience,Negative,2024-09-23
+2948051,369899578,44198187,3,The packaging was poor.,App Experience,Negative,2023-08-19
+3599242,8426805628,11636968,5,"Excellent quality, will buy again!",Product Quality,Positive,2023-04-17
+3747956,8853713324,58505903,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-08-07
+4421683,8397785448,67952740,4,Highly recommended!,App Experience,Positive,2024-09-04
+5453353,645282074,13265605,3,"Average experience, could improve.",Delivery,Neutral,2023-05-25
+9605309,7568450733,59518795,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-04-09
+1887717,2218319201,40587811,4,"Average experience, could improve.",Customer Service,Neutral,2024-11-01
+3914485,3907599008,31328762,4,The product met my expectations.,Customer Service,Neutral,2023-12-12
+6152739,4540563647,79257353,3,The order was incorrect.,Customer Service,Negative,2023-05-14
+5527183,3742575364,42723554,5,Items were in perfect condition.,Delivery,Positive,2023-05-08
+428746,7484465509,73393269,1,The packaging was poor.,Customer Service,Negative,2024-09-27
+8187670,4813038298,27304827,2,Taste was not as expected.,Customer Service,Negative,2024-05-23
+5459366,9286199495,5751638,4,Highly recommended!,App Experience,Positive,2023-09-10
+3680667,2214666083,66427343,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-08-13
+875533,5133661902,79695653,4,Great prices and fast delivery!,Customer Service,Positive,2023-11-13
+9083592,2491374111,2361575,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-08-10
+4753532,1461081366,13604883,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-08-15
+5998210,8924056486,74172010,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-04-08
+7816849,1659181364,27513158,2,I had a bad experience.,Delivery,Negative,2023-08-26
+3984709,4526087670,54923640,4,"Overall good experience, thank you!",App Experience,Positive,2023-11-03
+6006476,7317676958,92356639,2,Delivery was late and I was unhappy.,App Experience,Negative,2023-07-02
+3909512,3547439109,33481252,2,Very disappointed with the quality.,App Experience,Negative,2023-04-13
+4483011,2485242479,25526479,4,Customer service was very helpful.,Delivery,Positive,2023-04-11
+6494912,1837634871,98241853,2,Items were missing from my order.,Customer Service,Negative,2023-05-06
+6974458,6247819401,57526322,4,Very happy with the service!,Delivery,Positive,2023-03-30
+320914,2902411553,93122847,3,The product met my expectations.,Product Quality,Neutral,2023-11-01
+7249563,3571922553,69364309,3,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-01-04
+2283634,9166904790,57674875,1,Product was damaged during delivery.,Customer Service,Negative,2024-01-19
+3384233,7256340388,30042971,5,"Excellent quality, will buy again!",Delivery,Positive,2023-10-08
+9781975,4178578583,69340015,1,Delivery was late and I was unhappy.,App Experience,Negative,2024-09-29
+4016236,1541676341,73660582,4,Items were in perfect condition.,Delivery,Positive,2023-08-26
+5456993,3291765954,57523973,3,Product was damaged during delivery.,App Experience,Negative,2023-08-30
+6114451,8723912832,94552818,5,"Excellent quality, will buy again!",Product Quality,Positive,2024-01-19
+8497609,8612261848,46208150,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-06-18
+5189587,7660904370,30455484,4,Very happy with the service!,App Experience,Positive,2024-05-09
+4424806,6074172790,14944819,4,Good selection of products.,Customer Service,Positive,2023-07-26
+4834185,7886908865,1529180,5,"Overall good experience, thank you!",Delivery,Positive,2023-04-07
+3929456,2807634451,84986716,3,The product met my expectations.,App Experience,Neutral,2024-03-15
+6201,9271384187,67749649,1,The packaging was poor.,Delivery,Negative,2023-11-28
+2800790,461485679,4594944,3,The order was incorrect.,Customer Service,Negative,2023-08-08
+673112,7589464630,91196901,5,Good selection of products.,Delivery,Positive,2024-07-12
+7395665,3758135932,77007315,4,"Overall good experience, thank you!",Delivery,Positive,2023-08-25
+3174876,6724582316,14991661,4,Good selection of products.,Delivery,Positive,2023-10-29
+8541922,6101022928,10088428,4,"Excellent quality, will buy again!",Delivery,Positive,2024-10-02
+5518085,1397810713,9314637,5,Highly recommended!,Delivery,Positive,2023-12-09
+7247315,5456484560,62600289,2,Taste was not as expected.,Delivery,Negative,2024-09-26
+1919314,2860246948,8791577,3,"It was okay, nothing special.",Product Quality,Neutral,2024-09-25
+5005913,5393607402,14272050,3,"Average experience, could improve.",Customer Service,Neutral,2023-12-17
+8137045,5865390748,30042971,4,Customer service was very helpful.,Customer Service,Positive,2024-10-01
+5581175,1337510774,80800079,4,The product met my expectations.,App Experience,Neutral,2024-07-19
+2258334,4098166849,33741801,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-10-12
+578260,9766990467,48358028,1,Product was damaged during delivery.,App Experience,Negative,2023-06-30
+1263164,4309308088,18642306,5,Good selection of products.,App Experience,Positive,2023-12-02
+9095652,4527342708,81183415,4,Very happy with the service!,App Experience,Positive,2023-10-03
+3801127,7544245121,87160527,5,Great prices and fast delivery!,Customer Service,Positive,2024-09-26
+5123205,7107216633,10857389,4,"It was okay, nothing special.",Product Quality,Neutral,2024-06-27
+6258873,9509887699,23448955,5,Customer service was very helpful.,Delivery,Positive,2024-01-13
+2899399,7067630786,75082508,3,The product met my expectations.,Delivery,Neutral,2023-09-28
+7543481,4874880100,67271824,4,"Average experience, could improve.",Delivery,Neutral,2024-09-09
+9219270,2988215377,46802633,3,"It was okay, nothing special.",App Experience,Neutral,2024-08-18
+9483364,279851011,12967305,3,"Average experience, could improve.",Delivery,Neutral,2023-04-11
+8011393,1884314278,15534747,1,The packaging was poor.,Product Quality,Negative,2023-09-16
+6092101,6032675432,63368244,5,Great prices and fast delivery!,Product Quality,Positive,2024-09-29
+7181862,5066338759,48284116,4,The product met my expectations.,Product Quality,Neutral,2023-11-21
+1263914,9080324081,48554440,3,The product met my expectations.,Delivery,Neutral,2023-05-27
+742860,7542030170,49371494,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-12-21
+6084184,4673382071,21784094,3,"Average experience, could improve.",Delivery,Neutral,2024-01-16
+9094122,3224986973,66761643,5,Great prices and fast delivery!,App Experience,Positive,2024-02-16
+3701717,2233053313,15830066,3,"It was okay, nothing special.",Customer Service,Neutral,2023-10-14
+1105700,5236345617,61851054,5,Will definitely order again.,App Experience,Positive,2023-09-28
+1423073,9736844695,31978160,5,Will definitely order again.,Delivery,Positive,2024-04-09
+8662941,3798769654,75913572,5,"Overall good experience, thank you!",Product Quality,Positive,2024-09-28
+194572,9548480220,82594354,4,Very fresh and well-packaged.,App Experience,Positive,2023-09-08
+2928147,1786931285,1719710,4,Very happy with the service!,Product Quality,Positive,2023-06-29
+8191858,6890191424,57360162,5,Very fresh and well-packaged.,Customer Service,Positive,2024-06-13
+7533254,7906004940,65963876,3,The product met my expectations.,App Experience,Neutral,2023-04-27
+9220874,9411848231,59545278,2,Delivery was late and I was unhappy.,Delivery,Negative,2024-05-15
+199155,2295441899,58644651,4,Items were in perfect condition.,Delivery,Positive,2024-02-18
+5493687,1545044936,77921718,1,The order was incorrect.,Customer Service,Negative,2023-08-24
+590677,4248168019,29973346,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-03-26
+9033033,2106943908,27604184,4,"Average experience, could improve.",App Experience,Neutral,2024-01-28
+7114455,5816647866,81420960,4,"Average experience, could improve.",Product Quality,Neutral,2024-09-26
+7160079,1495975802,17390673,3,Taste was not as expected.,Delivery,Negative,2024-01-27
+4595410,1785144322,8025622,2,Very disappointed with the quality.,App Experience,Negative,2024-07-22
+4292010,4055690435,15568831,4,"Average experience, could improve.",Product Quality,Neutral,2023-04-05
+7144855,4064447117,6061349,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-02-25
+1883777,5853998391,94453274,3,Very disappointed with the quality.,Delivery,Negative,2023-09-08
+5033644,329790912,76925460,2,Delivery was late and I was unhappy.,App Experience,Negative,2024-08-04
+7705557,3475260976,57291761,1,The order was incorrect.,Customer Service,Negative,2023-03-26
+3148056,9284683425,30755306,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-05-16
+9231018,9389677233,99714944,5,Customer service was very helpful.,Delivery,Positive,2024-08-10
+4090243,652616858,10663246,3,The order was incorrect.,App Experience,Negative,2023-05-22
+3768358,5964122835,14006996,5,"Overall good experience, thank you!",App Experience,Positive,2024-03-29
+8442312,1978476136,97315135,4,"It was okay, nothing special.",App Experience,Neutral,2024-06-22
+758812,9651034668,70615775,4,Highly recommended!,App Experience,Positive,2024-09-07
+6642426,6244736404,8791577,4,Great prices and fast delivery!,App Experience,Positive,2024-08-19
+8683552,1266440097,88739922,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2024-01-01
+9683683,8007222259,31940833,5,Very happy with the service!,Delivery,Positive,2024-02-05
+557592,9195687538,74548003,3,The packaging was poor.,Delivery,Negative,2024-01-06
+5486566,2388064449,34237583,2,Not worth the price I paid.,Customer Service,Negative,2024-05-26
+3637250,8312320295,31076002,4,The product met my expectations.,Delivery,Neutral,2024-06-29
+6053670,3604982656,59207798,5,Good selection of products.,Product Quality,Positive,2024-09-19
+5965876,8916023990,3588443,2,I had a bad experience.,Customer Service,Negative,2024-05-18
+268937,9508359721,3002538,4,"It was okay, nothing special.",App Experience,Neutral,2024-08-24
+5308580,9196827234,51669263,3,The order was incorrect.,Customer Service,Negative,2023-10-31
+2822882,8368819094,42432226,2,Not worth the price I paid.,App Experience,Negative,2024-08-15
+1457627,2356073413,29902416,3,"It was okay, nothing special.",Product Quality,Neutral,2024-03-16
+2668183,4961370923,61020,4,"Average experience, could improve.",Delivery,Neutral,2024-02-04
+3731816,7562975685,89910157,2,Product was damaged during delivery.,Customer Service,Negative,2023-07-02
+8715838,5611686165,83660688,5,Very happy with the service!,Product Quality,Positive,2023-07-02
+1263890,2560588609,6291143,5,Very fresh and well-packaged.,App Experience,Positive,2024-06-21
+9759215,2300753276,92306841,3,"Average experience, could improve.",Customer Service,Neutral,2023-12-07
+1254042,7001417958,22358567,4,"It was okay, nothing special.",App Experience,Neutral,2024-03-28
+5606141,4926104391,47206881,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-10-24
+663206,2845954128,31324823,4,"Average experience, could improve.",Product Quality,Neutral,2024-07-04
+8007377,5161988291,65618148,1,Not worth the price I paid.,Delivery,Negative,2024-07-01
+6194869,8808930721,59329145,3,The product met my expectations.,App Experience,Neutral,2023-10-21
+3936767,7281243151,13581527,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-08-30
+9553826,6270463968,35434373,2,I had a bad experience.,Delivery,Negative,2023-10-03
+9971179,913881994,13251137,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-08-04
+5959696,1265254177,46378942,5,Very fresh and well-packaged.,App Experience,Positive,2023-09-24
+548051,103589925,65406127,2,The packaging was poor.,Delivery,Negative,2024-05-17
+593670,259622674,61002154,4,Very happy with the service!,Product Quality,Positive,2023-05-05
+1196273,6870670122,70529459,4,Very happy with the service!,Delivery,Positive,2023-11-24
+4878540,7133253616,14940427,5,"Overall good experience, thank you!",App Experience,Positive,2024-08-14
+9462518,169590729,10019218,4,"Overall good experience, thank you!",Product Quality,Positive,2024-05-23
+1134095,5710579377,67310893,4,"Average experience, could improve.",Delivery,Neutral,2024-06-06
+433454,7509638056,35912599,4,"Average experience, could improve.",App Experience,Neutral,2024-02-13
+8726393,127277515,35455991,4,Highly recommended!,Delivery,Positive,2023-09-30
+5931641,1002438039,85198177,1,The packaging was poor.,Customer Service,Negative,2024-02-17
+176838,2664220988,92091019,2,Delivery was late and I was unhappy.,Delivery,Negative,2023-05-05
+1013486,6770208707,8241122,3,Delivery was late and I was unhappy.,App Experience,Negative,2024-05-01
+3379600,4791895461,63793401,5,Will definitely order again.,Product Quality,Positive,2024-08-11
+8443186,1768504415,20209237,4,Items were in perfect condition.,App Experience,Positive,2023-09-15
+8833965,5194396051,12338529,5,Great prices and fast delivery!,App Experience,Positive,2024-10-26
+9532989,6531356394,85561151,3,The product met my expectations.,App Experience,Neutral,2023-05-09
+4901338,4607715908,59095971,3,"Average experience, could improve.",Customer Service,Neutral,2024-08-24
+8914932,2426015858,22081691,4,"It was okay, nothing special.",Delivery,Neutral,2024-06-03
+4171371,5236061455,48158494,4,"It was okay, nothing special.",Customer Service,Neutral,2023-04-07
+7202647,1108215973,2928026,3,"Average experience, could improve.",Delivery,Neutral,2023-12-17
+1951970,4599327740,77862447,2,The packaging was poor.,App Experience,Negative,2023-08-25
+1601958,8861557989,52913011,3,"Delivery was fine, but the product could be better.",App Experience,Neutral,2024-08-25
+5448415,6026842782,75928073,5,Great prices and fast delivery!,Customer Service,Positive,2024-08-27
+6743481,8537081061,57956497,2,Delivery was late and I was unhappy.,App Experience,Negative,2023-08-16
+4861693,2624508626,63262519,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-02-28
+3538390,4466716432,29689766,5,Highly recommended!,Product Quality,Positive,2023-06-09
+4151824,6722040962,83412446,4,Will definitely order again.,Product Quality,Positive,2023-11-14
+6854268,5755859055,79592021,3,"It was okay, nothing special.",Customer Service,Neutral,2024-10-30
+4835697,9866554851,63793401,1,Delivery was late and I was unhappy.,App Experience,Negative,2023-07-03
+4979031,866693541,14472401,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-06-24
+4276242,3886370975,96903782,4,"Excellent quality, will buy again!",Delivery,Positive,2024-05-08
+1104081,8200985533,1855421,3,I had a bad experience.,Delivery,Negative,2024-01-08
+9479999,2954397481,93318833,1,Items were missing from my order.,Product Quality,Negative,2024-01-31
+1000172,2444273306,32003512,2,Items were missing from my order.,Delivery,Negative,2024-06-27
+3375739,5936596117,67729191,5,Very happy with the service!,Customer Service,Positive,2024-10-25
+8469697,4856827800,43784632,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-08-20
+7617381,9958741781,95971469,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-08-26
+2677176,4898477588,66766629,3,The order was incorrect.,Product Quality,Negative,2024-02-15
+8449694,7096530350,97411107,4,Great prices and fast delivery!,Product Quality,Positive,2024-06-26
+1795894,1885906938,13455530,4,The product met my expectations.,Delivery,Neutral,2023-10-09
+5766318,8183315245,80499378,3,"It was okay, nothing special.",App Experience,Neutral,2024-02-27
+9394914,9118004489,37288781,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-02-02
+6670600,932482893,81088747,4,"It was okay, nothing special.",Customer Service,Neutral,2024-07-24
+6453103,3331935300,29095552,1,Items were missing from my order.,Delivery,Negative,2023-06-15
+5686022,5125482761,89531595,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-05-28
+3663130,8290493339,69340015,1,I had a bad experience.,App Experience,Negative,2024-01-29
+4373463,7769253886,8351747,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-09-25
+4393080,6590867973,56441247,5,Items were in perfect condition.,Product Quality,Positive,2023-11-20
+6894285,1239385001,82359623,3,"It was okay, nothing special.",App Experience,Neutral,2023-09-27
+1258811,7271609994,11616535,4,"Average experience, could improve.",Product Quality,Neutral,2023-04-25
+8956798,32613017,82594354,5,"Excellent quality, will buy again!",Delivery,Positive,2023-03-17
+8634012,7572826287,71252391,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-04-23
+1592140,804414742,42781544,3,The order was incorrect.,Product Quality,Negative,2024-07-15
+6503213,3204128006,62323608,5,Highly recommended!,Product Quality,Positive,2023-11-22
+3561233,1492403962,11389698,4,Highly recommended!,Delivery,Positive,2023-07-09
+1629735,3833878150,644189,3,"It was okay, nothing special.",Delivery,Neutral,2024-06-23
+5841843,7722059222,63630649,3,I had a bad experience.,Product Quality,Negative,2023-11-16
+6973629,5296157775,99231937,5,Items were in perfect condition.,Delivery,Positive,2024-07-27
+9205838,9553518696,83304462,3,"Average experience, could improve.",Customer Service,Neutral,2023-07-11
+2486239,3845481278,63870636,4,The product met my expectations.,Delivery,Neutral,2023-07-05
+1066171,283675535,20238921,4,Will definitely order again.,Product Quality,Positive,2023-03-24
+6089827,9126871366,67696145,4,Very fresh and well-packaged.,Customer Service,Positive,2023-05-18
+4807430,4434816229,63292875,4,"It was okay, nothing special.",Delivery,Neutral,2023-09-14
+3059574,4233626614,24043135,1,Not worth the price I paid.,Customer Service,Negative,2024-07-28
+1558301,1816814476,85198177,1,I had a bad experience.,Delivery,Negative,2024-11-04
+42109,6917020296,34655710,1,I had a bad experience.,App Experience,Negative,2024-07-10
+1079217,2499190829,17159117,3,"Average experience, could improve.",Delivery,Neutral,2023-10-31
+4075027,5062545226,84275450,4,"Average experience, could improve.",Product Quality,Neutral,2023-11-28
+6039931,9525140554,91500615,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-10-15
+1259060,8049805410,23098216,2,Product was damaged during delivery.,Delivery,Negative,2024-09-27
+5372251,5352647396,49756591,5,Highly recommended!,App Experience,Positive,2023-10-11
+9238973,47953423,96806748,4,The product met my expectations.,Product Quality,Neutral,2024-02-27
+2401703,2300265337,90246977,3,The order was incorrect.,Delivery,Negative,2024-01-01
+9487600,5376218500,24644542,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-11-16
+6147300,3303891913,84361534,3,"Average experience, could improve.",App Experience,Neutral,2024-01-15
+7316905,4557188271,17597449,4,Customer service was very helpful.,App Experience,Positive,2024-05-16
+1028267,5578822558,8817168,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-08-06
+3832333,9830742370,49806393,4,Highly recommended!,Customer Service,Positive,2024-02-09
+6640879,7971689217,64932019,4,Very happy with the service!,Product Quality,Positive,2023-10-18
+2714845,5967495442,77086074,3,"Average experience, could improve.",Product Quality,Neutral,2024-07-18
+9159442,3816542830,81822935,3,The product met my expectations.,Customer Service,Neutral,2023-08-18
+7025995,8757869416,85518832,1,The order was incorrect.,Delivery,Negative,2024-05-03
+5169467,8016651984,90745023,3,I had a bad experience.,Product Quality,Negative,2023-04-30
+192970,2136873695,2391900,4,"Overall good experience, thank you!",Delivery,Positive,2023-07-09
+387152,1806118907,75752515,1,Items were missing from my order.,Product Quality,Negative,2023-12-25
+8129369,8257221712,5277675,5,Very fresh and well-packaged.,Product Quality,Positive,2023-10-07
+1500768,8091385479,16082651,5,Very happy with the service!,Customer Service,Positive,2024-04-09
+5641165,5438908316,59815512,5,Good selection of products.,App Experience,Positive,2024-04-03
+4889229,8494582006,60967677,3,The product met my expectations.,Product Quality,Neutral,2023-05-04
+4412931,1427911940,20634789,3,The product met my expectations.,Delivery,Neutral,2024-02-24
+4436657,8732072897,12077371,2,Taste was not as expected.,Product Quality,Negative,2023-06-14
+5005753,2065203676,36146306,2,I had a bad experience.,App Experience,Negative,2024-01-15
+2841360,8185684967,46686696,4,Customer service was very helpful.,Delivery,Positive,2023-05-05
+6675115,4416398885,10945990,5,"Overall good experience, thank you!",Customer Service,Positive,2024-10-22
+7026811,8420144998,72164737,3,Very disappointed with the quality.,App Experience,Negative,2023-11-25
+7446356,6011117738,24337950,3,"Average experience, could improve.",Product Quality,Neutral,2024-01-07
+265156,7389054351,25585013,5,Very happy with the service!,Customer Service,Positive,2023-12-22
+9058195,8465721207,30192942,4,"Average experience, could improve.",Customer Service,Neutral,2024-06-21
+682817,4485391413,11478478,4,"Average experience, could improve.",Product Quality,Neutral,2023-12-21
+371999,2106569369,27513158,4,"It was okay, nothing special.",Customer Service,Neutral,2024-01-02
+4846712,7703144556,31328762,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-12-21
+5775016,671459763,50630016,4,The product met my expectations.,Product Quality,Neutral,2024-06-23
+1136406,3118070064,50518311,5,"Overall good experience, thank you!",Product Quality,Positive,2023-06-05
+4392807,9854897999,72415263,2,Very disappointed with the quality.,Product Quality,Negative,2023-10-04
+4820453,9334479603,49147776,3,Delivery was late and I was unhappy.,Product Quality,Negative,2023-04-16
+2482108,4656471694,60728956,3,Not worth the price I paid.,Customer Service,Negative,2023-12-09
+8349571,8162867215,25713335,1,Customer service was not helpful.,App Experience,Negative,2024-08-24
+1755904,6660596550,48554440,2,Product was damaged during delivery.,Delivery,Negative,2024-06-21
+394093,2784959025,59207798,3,Product was damaged during delivery.,Product Quality,Negative,2023-04-07
+8509910,174306009,87457446,4,Items were in perfect condition.,Delivery,Positive,2024-08-09
+8946524,1674463798,52085702,4,The product met my expectations.,App Experience,Neutral,2024-09-21
+6030331,8443685057,19400174,3,"Average experience, could improve.",Product Quality,Neutral,2023-07-02
+7997985,1754472592,33331259,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-06-11
+2916512,4922364507,79628054,4,Great prices and fast delivery!,Delivery,Positive,2024-07-06
+9482081,7009619835,11063505,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-10-28
+9087201,3298603544,74515162,2,Very disappointed with the quality.,App Experience,Negative,2023-06-16
+8669148,5281640953,65396354,4,Very fresh and well-packaged.,Delivery,Positive,2024-05-19
+4969464,8026827967,49371494,2,I had a bad experience.,App Experience,Negative,2023-06-17
+8082919,8955573840,21461764,3,I had a bad experience.,Customer Service,Negative,2023-07-28
+9556216,6501113916,22210238,5,Customer service was very helpful.,Product Quality,Positive,2024-01-07
+9545368,8463856241,87463923,3,"Average experience, could improve.",Customer Service,Neutral,2023-04-10
+3673091,7388846009,59094034,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-02-22
+328822,6454001692,2136830,2,Customer service was not helpful.,Delivery,Negative,2023-09-09
+3819380,7609681987,22076522,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-10-16
+7866548,5132095929,96373206,4,Great prices and fast delivery!,Delivery,Positive,2024-06-29
+2164847,77053363,74172010,4,The product met my expectations.,App Experience,Neutral,2023-05-04
+4431634,7079057004,1507408,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-09-30
+5097672,6065496420,12277039,1,The packaging was poor.,Delivery,Negative,2023-05-16
+4442028,1989547877,60700850,1,Not worth the price I paid.,Customer Service,Negative,2023-12-14
+2733106,4177774653,23844919,1,Very disappointed with the quality.,App Experience,Negative,2024-05-20
+7069842,6109777696,89699655,3,"Average experience, could improve.",App Experience,Neutral,2024-10-17
+8666461,1519072771,70615775,4,"It was okay, nothing special.",Delivery,Neutral,2024-08-01
+5974448,3395675979,88202341,4,"Average experience, could improve.",App Experience,Neutral,2023-06-10
+8388648,3542041943,55007963,5,Items were in perfect condition.,App Experience,Positive,2024-09-06
+4210815,3217749279,40643232,1,Very disappointed with the quality.,Customer Service,Negative,2023-09-29
+6260794,2148242015,39093069,3,The order was incorrect.,Customer Service,Negative,2023-05-01
+5960061,3263142674,12455156,4,"It was okay, nothing special.",Delivery,Neutral,2024-01-30
+9221056,8589621333,38420886,2,The packaging was poor.,Customer Service,Negative,2023-10-01
+4316711,838401679,89699655,3,Very disappointed with the quality.,Product Quality,Negative,2023-07-23
+3294952,8674211510,10562528,3,The product met my expectations.,Customer Service,Neutral,2023-09-01
+1136408,7877665931,35434373,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-12-24
+4813244,1855924568,33472376,5,Great prices and fast delivery!,App Experience,Positive,2024-08-20
+3155305,2899786983,31456752,3,Not worth the price I paid.,App Experience,Negative,2023-10-24
+5066195,7040313500,90298394,3,"It was okay, nothing special.",Delivery,Neutral,2024-10-14
+7892860,951657166,63624332,1,Not worth the price I paid.,Delivery,Negative,2024-04-21
+1957314,1239928207,79591237,2,Customer service was not helpful.,Customer Service,Negative,2023-09-11
+7225314,9463013186,11928321,5,Good selection of products.,App Experience,Positive,2023-06-29
+4577854,6131815766,65514005,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2023-03-18
+3239816,728523620,46699982,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-08-31
+249866,8982211913,23984022,5,Very fresh and well-packaged.,App Experience,Positive,2024-09-19
+6954818,4467093205,8025622,3,Very disappointed with the quality.,App Experience,Negative,2023-10-24
+3152074,2567590825,13604883,4,"It was okay, nothing special.",App Experience,Neutral,2023-10-10
+3153160,6048321120,24357425,4,"Excellent quality, will buy again!",App Experience,Positive,2024-07-25
+1780287,6665075012,19067680,3,"It was okay, nothing special.",Delivery,Neutral,2024-01-14
+263631,9448306266,74038361,1,The packaging was poor.,App Experience,Negative,2024-04-16
+502705,5682816404,10830043,4,Very fresh and well-packaged.,App Experience,Positive,2023-07-10
+453891,8056162498,11446157,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-05-08
+5618564,9006387145,61226563,3,"It was okay, nothing special.",Product Quality,Neutral,2023-07-16
+6846162,470624828,59545278,4,The product met my expectations.,Delivery,Neutral,2023-08-21
+4702181,1446221570,59216664,5,Highly recommended!,Customer Service,Positive,2024-09-26
+1411292,3682639473,99301505,4,"Overall good experience, thank you!",Delivery,Positive,2023-11-21
+2778967,4197061567,52757321,5,Great prices and fast delivery!,Customer Service,Positive,2024-02-04
+8715578,3343789681,20689141,5,"Excellent quality, will buy again!",Delivery,Positive,2023-05-27
+4135711,8276417383,39976965,1,I had a bad experience.,App Experience,Negative,2024-06-18
+1790853,4361797433,1603358,5,Items were in perfect condition.,Customer Service,Positive,2023-08-05
+5351111,7760767006,93018527,3,"It was okay, nothing special.",Product Quality,Neutral,2023-08-19
+3857869,5015358514,4057678,3,"Average experience, could improve.",Customer Service,Neutral,2024-08-12
+3598465,6541281594,51812283,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-11-18
+2909023,4391559649,60904312,4,Customer service was very helpful.,Customer Service,Positive,2023-06-25
+7199080,8556188247,46623192,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-10-05
+7222962,4541530278,59517074,4,Will definitely order again.,Delivery,Positive,2024-04-05
+8352349,4688831157,13071673,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-07-03
+3771226,8128518434,94486311,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-08-12
+4065348,883309006,71229024,4,"It was okay, nothing special.",App Experience,Neutral,2024-04-09
+6860903,679546532,72942753,5,Good selection of products.,Delivery,Positive,2024-05-28
+2858606,4168163237,47503133,4,Highly recommended!,Delivery,Positive,2023-07-06
+7878663,994840771,85088479,4,Customer service was very helpful.,Product Quality,Positive,2023-10-15
+2967054,8707473624,22524981,2,The order was incorrect.,Delivery,Negative,2023-12-20
+9132205,6538760883,119099,3,The order was incorrect.,App Experience,Negative,2024-04-19
+9659750,1136528533,20956158,5,"Excellent quality, will buy again!",Customer Service,Positive,2023-08-22
+4915026,6656246719,19180962,1,Very disappointed with the quality.,Product Quality,Negative,2024-09-09
+9432013,5053033745,66485571,5,"Excellent quality, will buy again!",Product Quality,Positive,2024-04-09
+5741711,5532838325,6982488,4,"It was okay, nothing special.",App Experience,Neutral,2024-07-24
+3958853,1775389576,15830066,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-03-10
+1307363,1491991005,52215833,3,Very disappointed with the quality.,Product Quality,Negative,2024-03-04
+2844735,2390111460,70608515,2,Very disappointed with the quality.,Product Quality,Negative,2023-09-09
+389061,3503438244,24745800,2,Very disappointed with the quality.,App Experience,Negative,2024-02-14
+8423384,2613508245,45028365,5,Items were in perfect condition.,Delivery,Positive,2023-12-28
+7132626,4535670244,22210238,1,Taste was not as expected.,App Experience,Negative,2024-05-17
+8067827,6447596416,76987910,4,Good selection of products.,Customer Service,Positive,2023-10-08
+1310100,8257564936,15897933,3,Product was damaged during delivery.,App Experience,Negative,2024-03-31
+9598125,6159164139,35690581,1,The packaging was poor.,Delivery,Negative,2024-04-06
+6001815,422403644,56548063,2,The packaging was poor.,App Experience,Negative,2023-05-27
+2445457,3303209513,70084516,2,Very disappointed with the quality.,Customer Service,Negative,2024-03-09
+8698468,6924226309,62526567,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-09-27
+36734,7044351561,91024604,3,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-09-19
+5532216,8388644219,4444673,4,Very fresh and well-packaged.,Delivery,Positive,2024-04-21
+2091825,7713651693,8351747,5,Items were in perfect condition.,Delivery,Positive,2023-08-07
+5112150,3228806806,70543108,1,Very disappointed with the quality.,Product Quality,Negative,2023-06-29
+9315691,4967241271,45708879,4,Great prices and fast delivery!,Product Quality,Positive,2023-05-03
+5595938,3915323515,32987624,3,"Average experience, could improve.",Customer Service,Neutral,2024-09-11
+5412614,3451246886,36774480,3,Items were missing from my order.,Delivery,Negative,2024-05-22
+1223481,6638513435,32809328,4,Very happy with the service!,Customer Service,Positive,2024-08-04
+5719693,854218304,84377964,5,Great prices and fast delivery!,Customer Service,Positive,2023-11-04
+2722298,2359961993,28995786,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-06-18
+6289991,2284551326,68063317,3,The order was incorrect.,App Experience,Negative,2023-10-07
+2078050,3559061334,79991320,3,The product met my expectations.,Customer Service,Neutral,2023-06-09
+4405098,833581472,31026200,3,Not worth the price I paid.,App Experience,Negative,2023-08-19
+2283550,9852996866,19145354,3,I had a bad experience.,Product Quality,Negative,2024-06-26
+8890516,1934158144,65134271,3,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-04-02
+9396068,1172544737,30188374,4,"Excellent quality, will buy again!",App Experience,Positive,2023-11-24
+1442543,3396210655,52075070,3,Product was damaged during delivery.,App Experience,Negative,2023-10-24
+7288666,8891725854,13871547,3,Taste was not as expected.,Delivery,Negative,2023-05-16
+7581449,655792395,11254582,4,Good selection of products.,Customer Service,Positive,2024-04-19
+906286,5649255352,84119685,4,"Overall good experience, thank you!",Delivery,Positive,2024-10-30
+9766944,3985829990,81808190,4,Items were in perfect condition.,Customer Service,Positive,2024-07-19
+1250175,8316192789,25706121,4,"Average experience, could improve.",Product Quality,Neutral,2023-07-07
+3417089,562428866,57833505,3,"Average experience, could improve.",Delivery,Neutral,2023-04-17
+1277801,7423918026,84448310,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-04-27
+6962924,9350977708,41874489,3,The product met my expectations.,Product Quality,Neutral,2023-08-18
+2917013,2016183232,44928499,4,"Excellent quality, will buy again!",Customer Service,Positive,2023-07-19
+2091055,1530424665,45700739,5,Very fresh and well-packaged.,Delivery,Positive,2023-04-21
+3503160,7486807731,71189232,4,"It was okay, nothing special.",Product Quality,Neutral,2023-12-13
+2975338,6822492679,98540377,1,Product was damaged during delivery.,Product Quality,Negative,2023-07-28
+2853591,9258876870,26303194,3,Very disappointed with the quality.,Delivery,Negative,2024-03-14
+2056599,1955989715,77862447,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-12-27
+9721776,2847236502,6812439,5,Great prices and fast delivery!,Product Quality,Positive,2024-07-16
+7151992,5271866987,10562528,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-08-27
+7125255,6269075067,81382213,5,Items were in perfect condition.,App Experience,Positive,2023-11-16
+4833861,4415332793,7333934,1,Product was damaged during delivery.,Product Quality,Negative,2024-04-25
+1188667,4371924002,75944533,2,I had a bad experience.,App Experience,Negative,2024-10-21
+1837680,3329455953,31371112,1,The order was incorrect.,Delivery,Negative,2024-03-01
+2702769,9890817032,12967305,5,Customer service was very helpful.,App Experience,Positive,2023-04-24
+702403,9247779866,19523014,5,Customer service was very helpful.,Delivery,Positive,2024-10-24
+4159065,9957927297,35349582,2,The order was incorrect.,App Experience,Negative,2023-06-07
+9010621,6729422433,68159723,3,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2023-07-19
+9304056,1765001264,1697604,3,"It was okay, nothing special.",App Experience,Neutral,2023-07-06
+3864692,5144793312,59518795,3,"Average experience, could improve.",App Experience,Neutral,2024-08-01
+49225,679196318,18642306,4,Items were in perfect condition.,Delivery,Positive,2024-08-19
+6435438,4054828941,99893898,4,Great prices and fast delivery!,Delivery,Positive,2023-12-15
+7037520,6412390967,66023110,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-02-03
+8051225,5812379362,46504355,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-08-05
+1731759,9593816617,44589829,4,Items were in perfect condition.,Customer Service,Positive,2023-05-28
+9536980,3186586558,9987182,5,Highly recommended!,Delivery,Positive,2024-02-21
+3354195,3355718103,91196901,1,The packaging was poor.,Product Quality,Negative,2023-09-10
+4136901,8697396531,21282544,4,Highly recommended!,App Experience,Positive,2023-10-23
+5730284,6948607495,18259715,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-08-28
+3664180,1694826296,12277039,5,Very fresh and well-packaged.,Customer Service,Positive,2023-05-09
+7407121,8370213291,10855630,4,"It was okay, nothing special.",Delivery,Neutral,2023-05-20
+9618583,8837578937,28663279,5,Very fresh and well-packaged.,Product Quality,Positive,2023-08-14
+8292947,6804747901,89619421,3,"It was okay, nothing special.",App Experience,Neutral,2024-01-31
+6158304,6737025662,44928499,4,The product met my expectations.,Delivery,Neutral,2023-03-28
+9948786,6160848562,59769142,4,Will definitely order again.,Delivery,Positive,2023-09-10
+9992700,8310385249,97315135,1,Delivery was late and I was unhappy.,App Experience,Negative,2023-07-29
+9857162,1695982633,81382213,4,"Average experience, could improve.",App Experience,Neutral,2024-01-13
+6275187,3084493525,32527479,2,Taste was not as expected.,Customer Service,Negative,2023-04-11
+443278,2575965518,38496400,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-10-25
+4473522,2285302205,13251137,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-08-25
+3620647,5626641031,65426878,4,"Average experience, could improve.",App Experience,Neutral,2024-05-19
+1401262,1117730990,96640716,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-08-23
+4851172,9251851237,94453274,5,Will definitely order again.,Product Quality,Positive,2023-11-25
+4722643,7188183056,84953008,3,"It was okay, nothing special.",Delivery,Neutral,2023-08-06
+7693454,6688575911,48943848,3,The product met my expectations.,Delivery,Neutral,2023-12-26
+6116789,4505129824,17341194,4,Items were in perfect condition.,App Experience,Positive,2023-11-14
+5713900,5953535252,79630614,3,Delivery was late and I was unhappy.,App Experience,Negative,2024-06-08
+1540943,5189768940,50045027,4,"Average experience, could improve.",App Experience,Neutral,2023-10-05
+5969540,168180571,89910157,4,"Average experience, could improve.",App Experience,Neutral,2023-03-16
+7747355,7388091459,10562528,4,Will definitely order again.,Product Quality,Positive,2024-10-16
+7763704,3158981349,92038780,3,Taste was not as expected.,Customer Service,Negative,2023-10-25
+8858420,6601671674,49136375,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-07-09
+2333633,822235931,44410149,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-08-09
+2368789,8706556166,84953008,3,"It was okay, nothing special.",Delivery,Neutral,2024-09-11
+1722620,8603941640,82948843,2,Taste was not as expected.,Customer Service,Negative,2024-01-06
+3199955,9296381620,50630016,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-04-28
+9799538,7728205680,46023497,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-06-15
+7833575,7906839225,56548063,3,"Average experience, could improve.",Customer Service,Neutral,2023-10-28
+4755342,238520071,77320193,2,Delivery was late and I was unhappy.,Product Quality,Negative,2024-02-20
+3895127,9972678893,45033270,1,Very disappointed with the quality.,Product Quality,Negative,2024-08-13
+7592490,8377146126,33331259,5,Highly recommended!,Customer Service,Positive,2024-02-27
+7876022,4644950813,81655250,4,"Overall good experience, thank you!",Product Quality,Positive,2023-08-21
+5010171,7471013149,46185579,1,Delivery was late and I was unhappy.,App Experience,Negative,2024-10-13
+2041930,9328094731,77086539,3,Items were missing from my order.,App Experience,Negative,2024-08-21
+4876303,2548452255,44776601,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-09-18
+4960526,8290229112,88923048,4,The product met my expectations.,Delivery,Neutral,2024-03-09
+8567193,482214790,31156674,4,The product met my expectations.,Customer Service,Neutral,2023-04-10
+2138553,8972877222,57291761,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-10-26
+3115449,5980648426,23982977,2,The order was incorrect.,Customer Service,Negative,2023-12-15
+5188558,2051599638,44409533,1,I had a bad experience.,Product Quality,Negative,2023-04-22
+4009881,1001453982,34668988,5,Great prices and fast delivery!,Product Quality,Positive,2023-07-31
+7019941,4028266143,19216141,1,Product was damaged during delivery.,Delivery,Negative,2023-03-16
+478239,4590662628,87200291,3,Not worth the price I paid.,Customer Service,Negative,2024-01-10
+8494396,622705569,93723634,5,Great prices and fast delivery!,Customer Service,Positive,2024-07-07
+2902698,6510283268,67383024,3,Very disappointed with the quality.,Customer Service,Negative,2024-06-12
+1014933,7566730050,39153585,4,Will definitely order again.,Delivery,Positive,2023-05-14
+9803651,3330538479,98246574,2,Items were missing from my order.,Delivery,Negative,2024-01-23
+9546144,6158083683,78158536,5,"Overall good experience, thank you!",Customer Service,Positive,2024-03-08
+9919641,9391482926,56352626,3,Not worth the price I paid.,App Experience,Negative,2023-09-12
+1368414,8510312737,89361574,4,Customer service was very helpful.,App Experience,Positive,2024-03-06
+8820500,3857021231,91973128,4,Customer service was very helpful.,Delivery,Positive,2023-09-28
+16923,9775070757,55042740,4,Will definitely order again.,Product Quality,Positive,2024-03-15
+6397203,2503209946,26844216,1,Very disappointed with the quality.,Customer Service,Negative,2024-04-28
+8809496,2416767295,767523,3,The packaging was poor.,Customer Service,Negative,2024-07-05
+9781710,2475154947,13760839,3,The product met my expectations.,Product Quality,Neutral,2024-01-14
+6064603,5033541164,32987624,4,Customer service was very helpful.,Customer Service,Positive,2024-05-26
+4726161,9768154003,88045094,5,Great prices and fast delivery!,Delivery,Positive,2024-01-23
+4480675,9024719693,21597477,5,Very fresh and well-packaged.,Delivery,Positive,2024-06-06
+6749864,882082341,75828735,3,Taste was not as expected.,App Experience,Negative,2024-10-10
+4088403,3937750618,46504355,1,Very disappointed with the quality.,Customer Service,Negative,2023-08-26
+4170052,4538204462,35812567,1,I had a bad experience.,App Experience,Negative,2024-02-26
+9833616,4302375314,96253172,1,Very disappointed with the quality.,Customer Service,Negative,2024-03-03
+4732407,9361578823,81373608,4,"Excellent quality, will buy again!",Customer Service,Positive,2023-08-18
+904561,6000890622,62828341,2,Taste was not as expected.,Customer Service,Negative,2024-09-14
+3548365,6535672015,4758426,3,Taste was not as expected.,App Experience,Negative,2023-05-05
+1208337,9073572548,97111069,4,The product met my expectations.,Customer Service,Neutral,2023-05-02
+2453413,9594095277,27604184,5,Great prices and fast delivery!,Delivery,Positive,2024-03-10
+5249664,7838223552,85854265,3,"It was okay, nothing special.",Delivery,Neutral,2023-12-07
+4983782,962319394,44723662,4,Good selection of products.,Product Quality,Positive,2023-08-22
+1535389,8391555591,14006996,5,"Overall good experience, thank you!",Product Quality,Positive,2023-08-25
+4740952,5592928753,46875863,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-08-23
+2309893,1163798451,25641500,2,The order was incorrect.,App Experience,Negative,2023-10-04
+2072967,7309958460,3282647,5,Good selection of products.,Delivery,Positive,2024-01-20
+1374697,7381549355,75082508,5,Great prices and fast delivery!,Customer Service,Positive,2023-09-28
+4714369,8132887999,84456355,2,The packaging was poor.,Product Quality,Negative,2024-02-25
+8770972,2161235338,38902882,5,Good selection of products.,App Experience,Positive,2024-04-12
+7777342,4079286483,22227829,4,Great prices and fast delivery!,App Experience,Positive,2023-05-19
+2004729,5001931575,23380116,5,Will definitely order again.,App Experience,Positive,2024-10-28
+5383033,844328418,29584848,2,Delivery was late and I was unhappy.,Customer Service,Negative,2023-04-11
+8997814,8110316958,61226835,1,Very disappointed with the quality.,Delivery,Negative,2024-01-30
+7748391,5881059783,2219590,4,Very fresh and well-packaged.,App Experience,Positive,2023-08-01
+9104541,7188270379,86487478,3,Items were missing from my order.,Customer Service,Negative,2024-04-15
+7087910,5060677329,68219091,3,Not worth the price I paid.,Delivery,Negative,2024-03-29
+6704730,5278014717,31776996,5,Highly recommended!,Product Quality,Positive,2024-04-15
+7292721,8708211566,38420886,3,"It was okay, nothing special.",Customer Service,Neutral,2023-04-30
+1136751,931138604,38133873,3,The product met my expectations.,Customer Service,Neutral,2023-08-24
+1943750,4148760273,93122847,5,Very happy with the service!,Product Quality,Positive,2024-05-22
+862586,8709694061,6724509,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-10-17
+2238576,5289436093,98211325,5,"Excellent quality, will buy again!",Delivery,Positive,2024-04-18
+3476741,9196796718,68941950,3,Very disappointed with the quality.,App Experience,Negative,2023-07-06
+4787628,9359187866,60732869,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-12-18
+4745815,7089292009,8791577,3,The product met my expectations.,Customer Service,Neutral,2023-04-05
+8802816,7596333614,88684966,3,"Average experience, could improve.",App Experience,Neutral,2023-03-30
+7611885,3367039425,86050297,3,"It was okay, nothing special.",App Experience,Neutral,2024-03-10
+7926825,6594929133,45868300,2,Taste was not as expected.,Customer Service,Negative,2023-04-14
+5140466,4058658914,96001315,4,"It was okay, nothing special.",Product Quality,Neutral,2024-02-09
+5390862,4212894712,20310720,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-06-09
+7080415,506804807,9107360,5,"Overall good experience, thank you!",Product Quality,Positive,2024-07-10
+9059940,3473012553,89669139,2,Very disappointed with the quality.,Customer Service,Negative,2024-02-16
+5258032,8803314647,93938425,3,"Average experience, could improve.",Product Quality,Neutral,2024-08-17
+8412570,7442478777,28289030,2,The order was incorrect.,App Experience,Negative,2023-10-17
+6797094,8478376092,91500615,2,Customer service was not helpful.,Product Quality,Negative,2023-04-17
+408309,1023260165,10683250,3,The product met my expectations.,Delivery,Neutral,2024-02-16
+3295542,2694800415,36675827,1,Items were missing from my order.,Delivery,Negative,2024-04-04
+1678914,1577085460,74682740,1,Customer service was not helpful.,Delivery,Negative,2023-09-22
+5247882,6788884093,2566268,4,Will definitely order again.,App Experience,Positive,2024-10-06
+7824497,6872621077,77128325,3,Taste was not as expected.,Customer Service,Negative,2023-09-14
+2560910,9720683332,87641623,5,"Excellent quality, will buy again!",Product Quality,Positive,2024-06-23
+4593552,1355164713,28995786,5,Highly recommended!,Product Quality,Positive,2023-09-03
+9903239,8396347551,36737539,4,"It was okay, nothing special.",App Experience,Neutral,2023-09-30
+4350650,5314758068,48776805,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-02-03
+5915648,5695124358,90144978,5,Good selection of products.,App Experience,Positive,2024-05-16
+725200,1689937124,21701991,5,Great prices and fast delivery!,Product Quality,Positive,2024-01-17
+4343192,4404350734,57892837,5,Will definitely order again.,Customer Service,Positive,2024-01-16
+5093913,7060468800,83867512,1,Customer service was not helpful.,Delivery,Negative,2024-07-03
+1755551,8126970833,14161586,4,"Average experience, could improve.",Delivery,Neutral,2024-09-14
+1442291,5842678913,6756256,5,Great prices and fast delivery!,Product Quality,Positive,2024-06-02
+3182946,8675579025,44409533,4,"Average experience, could improve.",Delivery,Neutral,2024-07-06
+5655176,7765110772,33871107,5,Very fresh and well-packaged.,Customer Service,Positive,2024-06-01
+9727313,6865922682,14255231,5,"Excellent quality, will buy again!",App Experience,Positive,2024-06-16
+4707258,3292929952,29272253,2,Product was damaged during delivery.,Delivery,Negative,2024-09-10
+8461435,8171660349,79628054,5,"Overall good experience, thank you!",Product Quality,Positive,2024-05-09
+8191768,5375295409,17843667,2,I had a bad experience.,Product Quality,Negative,2024-10-05
+4435159,8337599633,41073776,3,The product met my expectations.,Customer Service,Neutral,2023-11-21
+5959980,511736499,38615653,3,"It was okay, nothing special.",Product Quality,Neutral,2024-10-24
+8623710,372962997,43799224,4,Customer service was very helpful.,Product Quality,Positive,2024-04-18
+2818195,9074325310,35435896,2,Very disappointed with the quality.,Customer Service,Negative,2024-04-23
+89109,6131680348,83701325,2,Very disappointed with the quality.,Delivery,Negative,2024-07-19
+4366924,3010047327,5716817,1,Items were missing from my order.,Customer Service,Negative,2023-12-15
+6518834,3263203775,44888581,1,Not worth the price I paid.,Product Quality,Negative,2024-09-28
+445517,7266772806,79942821,1,Very disappointed with the quality.,App Experience,Negative,2024-09-06
+1504712,4152441944,92636025,5,"Overall good experience, thank you!",Customer Service,Positive,2023-04-25
+5639495,7803665404,63571453,2,Items were missing from my order.,Delivery,Negative,2023-05-27
+367880,6244718082,2400009,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-05-22
+7466754,5170777528,31537100,1,I had a bad experience.,Delivery,Negative,2023-05-01
+5116156,2282234185,94706375,3,Taste was not as expected.,Product Quality,Negative,2024-07-14
+7974792,9323909987,47990044,1,The order was incorrect.,App Experience,Negative,2024-05-09
+9300474,6774241153,29272253,3,"Average experience, could improve.",Customer Service,Neutral,2024-09-23
+1208750,5998035939,88324928,5,Highly recommended!,App Experience,Positive,2024-02-22
+8667253,1435353007,48281892,3,The product met my expectations.,Product Quality,Neutral,2024-01-19
+3980335,6853654698,85198177,4,Customer service was very helpful.,App Experience,Positive,2023-08-06
+208810,997698125,97492493,3,The packaging was poor.,Product Quality,Negative,2023-11-29
+6317302,8095547865,27620326,3,The product met my expectations.,Customer Service,Neutral,2023-03-19
+9531448,1954493018,41612464,4,"Average experience, could improve.",App Experience,Neutral,2024-08-25
+202063,1194228460,61516967,5,Highly recommended!,Customer Service,Positive,2024-03-11
+682222,5979489110,22161071,2,Items were missing from my order.,Product Quality,Negative,2023-09-07
+1628493,7216662926,76327561,5,Very happy with the service!,App Experience,Positive,2024-07-11
+7658013,1142626566,27304827,3,Not worth the price I paid.,Product Quality,Negative,2024-05-31
+6559425,6281619403,77921718,5,"Overall good experience, thank you!",Customer Service,Positive,2023-04-09
+2158528,8347207794,34853377,4,"It was okay, nothing special.",Customer Service,Neutral,2024-08-17
+9406171,6138091203,41261495,3,Not worth the price I paid.,App Experience,Negative,2023-09-09
+7736053,7809161755,12778027,4,Very happy with the service!,Product Quality,Positive,2023-04-10
+2913652,4777610024,81808190,5,Highly recommended!,App Experience,Positive,2024-05-25
+3730382,6812031667,66023110,3,Very disappointed with the quality.,Customer Service,Negative,2023-12-12
+6578433,2494813730,28663279,4,"It was okay, nothing special.",Customer Service,Neutral,2023-08-23
+5745866,8974710941,96109948,5,Will definitely order again.,Delivery,Positive,2024-09-03
+292869,2973502797,74694186,4,Highly recommended!,App Experience,Positive,2024-06-02
+7808003,8028917900,57340963,4,"Overall good experience, thank you!",Delivery,Positive,2023-07-18
+770300,455878765,55733729,2,Delivery was late and I was unhappy.,Customer Service,Negative,2024-07-06
+5111893,1525700767,61320989,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2023-05-29
+4648412,4922278509,76533277,2,Product was damaged during delivery.,Delivery,Negative,2023-05-31
+1237573,7118924734,66310963,3,Delivery was late and I was unhappy.,Product Quality,Negative,2023-10-10
+2993223,7513290139,26285589,2,Delivery was late and I was unhappy.,Delivery,Negative,2023-05-21
+1831625,6567954047,21809858,4,Good selection of products.,Product Quality,Positive,2023-07-09
+3957326,7415765726,75244116,3,Items were missing from my order.,App Experience,Negative,2023-08-05
+5211579,1229828587,42989999,3,The product met my expectations.,App Experience,Neutral,2023-10-27
+3756001,102639985,40392019,4,Good selection of products.,Product Quality,Positive,2023-08-27
+5284957,9080432189,50080663,2,Customer service was not helpful.,Product Quality,Negative,2024-08-27
+5156455,2686950796,22081691,3,The order was incorrect.,Product Quality,Negative,2023-05-15
+6853621,3205629870,95001589,3,"Average experience, could improve.",Customer Service,Neutral,2024-05-27
+4187929,7329085364,53392567,3,The product met my expectations.,App Experience,Neutral,2023-06-07
+8858173,5059765199,91562028,5,Highly recommended!,Delivery,Positive,2023-10-19
+7024084,4037817241,48716374,2,Product was damaged during delivery.,App Experience,Negative,2023-12-19
+6897186,8849914077,32527479,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2024-01-30
+5678000,9710865146,21282544,3,"Average experience, could improve.",Customer Service,Neutral,2023-05-11
+5299479,5533307028,21577948,3,The product met my expectations.,Customer Service,Neutral,2023-05-27
+1546968,3191281184,67538982,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-07-01
+8896134,2369121788,60062501,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-05-28
+8397738,4867298468,13492411,3,Taste was not as expected.,App Experience,Negative,2024-04-23
+2778322,1256813796,12832151,5,Highly recommended!,App Experience,Positive,2024-05-09
+6146487,2458783424,1497747,4,The product met my expectations.,Product Quality,Neutral,2023-06-02
+344048,4471162437,27971619,4,"It was okay, nothing special.",App Experience,Neutral,2024-02-06
+66658,1635083835,79135318,2,Delivery was late and I was unhappy.,Product Quality,Negative,2023-09-27
+4562866,7816293360,87669943,2,I had a bad experience.,App Experience,Negative,2023-07-27
+5252675,9982178143,89968482,3,"It was okay, nothing special.",Product Quality,Neutral,2023-12-08
+2383391,7177553918,10048910,4,"Average experience, could improve.",Delivery,Neutral,2023-03-31
+108132,7898301143,73660582,4,"It was okay, nothing special.",App Experience,Neutral,2023-08-10
+8183639,8712304346,40085705,2,Delivery was late and I was unhappy.,Delivery,Negative,2023-06-10
+4970357,8253576531,57063557,5,Very happy with the service!,Customer Service,Positive,2023-08-22
+5458271,443178123,56248757,3,Delivery was late and I was unhappy.,Customer Service,Negative,2024-08-29
+796848,1105231941,29600229,3,The product met my expectations.,App Experience,Neutral,2024-01-20
+6549194,3697060283,57642258,3,"It was okay, nothing special.",Delivery,Neutral,2024-08-25
+3263168,1463293930,85354059,4,Customer service was very helpful.,App Experience,Positive,2024-06-06
+9670615,2281544500,40692378,5,"Overall good experience, thank you!",Customer Service,Positive,2023-06-09
+4282954,4385491839,7228206,1,Delivery was late and I was unhappy.,Customer Service,Negative,2024-06-07
+8867293,9836424713,53815931,1,Delivery was late and I was unhappy.,Customer Service,Negative,2023-11-19
+4321323,2468420564,92027021,1,The packaging was poor.,Product Quality,Negative,2023-06-30
+3266475,8068903161,11705793,4,The product met my expectations.,Customer Service,Neutral,2024-02-14
+9138721,3618712852,27049432,3,The product met my expectations.,Customer Service,Neutral,2023-10-14
+9049814,5075205264,51034600,1,Product was damaged during delivery.,Product Quality,Negative,2024-04-22
+1687361,7087374685,48268435,4,Good selection of products.,Customer Service,Positive,2024-09-21
+5003269,6695408903,38613642,4,The product met my expectations.,Customer Service,Neutral,2023-05-24
+1037126,8101930640,92306841,2,Items were missing from my order.,Customer Service,Negative,2023-06-12
+2440958,5792721465,49617892,1,I had a bad experience.,Delivery,Negative,2024-10-18
+428466,9851618724,96149069,5,Good selection of products.,Customer Service,Positive,2023-10-03
+7052070,8475818223,12832151,3,"Average experience, could improve.",App Experience,Neutral,2023-11-16
+9689536,1606381345,31940833,4,The product met my expectations.,Delivery,Neutral,2023-03-22
+1298809,1214757247,46675763,3,The product met my expectations.,Delivery,Neutral,2023-09-06
+6180564,7478396641,77007315,4,The product met my expectations.,Product Quality,Neutral,2023-12-05
+5317931,2921310646,40117357,1,Not worth the price I paid.,Product Quality,Negative,2024-07-08
+1130375,1126011099,53557741,4,"Overall good experience, thank you!",App Experience,Positive,2024-02-21
+5118869,2846340681,77085443,3,I had a bad experience.,App Experience,Negative,2023-06-08
+49570,125551624,14693393,5,Good selection of products.,Customer Service,Positive,2024-08-12
+8408157,352569720,65660660,3,"Average experience, could improve.",Product Quality,Neutral,2023-06-23
+721269,738093341,30823988,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-03-17
+2537624,3239722852,26935187,3,The product met my expectations.,Customer Service,Neutral,2023-07-02
+68625,72748189,82286725,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-06-18
+551355,8524452029,40986000,3,The product met my expectations.,Delivery,Neutral,2023-11-07
+9046135,1240745644,22915611,5,Highly recommended!,Delivery,Positive,2023-05-20
+6737597,7927955136,32293017,4,Customer service was very helpful.,App Experience,Positive,2023-08-28
+3640042,2052163872,20634789,4,"Overall good experience, thank you!",Product Quality,Positive,2023-06-21
+1606730,3327784606,61982521,4,Items were in perfect condition.,Customer Service,Positive,2024-01-11
+8553394,9490161602,28663279,1,Very disappointed with the quality.,Customer Service,Negative,2023-04-26
+4748669,1706445141,93370787,3,Taste was not as expected.,App Experience,Negative,2024-03-11
+1599236,4150569633,2903620,3,Customer service was not helpful.,App Experience,Negative,2023-10-29
+6800809,9045592834,84119685,1,Items were missing from my order.,App Experience,Negative,2024-10-30
+8739388,1633238374,26303194,3,Very disappointed with the quality.,Customer Service,Negative,2023-08-12
+6182235,9096638812,70243933,1,Not worth the price I paid.,App Experience,Negative,2023-12-05
+299250,403352765,4057678,5,Very happy with the service!,Delivery,Positive,2024-09-30
+2751709,4893095476,21409946,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-10-04
+4463843,2875550803,40387944,1,Delivery was late and I was unhappy.,App Experience,Negative,2024-02-28
+8006370,6299539090,80796977,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-08-30
+2014466,7979108696,63368244,2,Items were missing from my order.,Delivery,Negative,2024-05-20
+443450,4910445344,44030130,4,"It was okay, nothing special.",Product Quality,Neutral,2024-05-18
+8042237,3057907418,81757554,1,Items were missing from my order.,Product Quality,Negative,2024-04-04
+3559125,1722808791,51014003,2,Items were missing from my order.,Customer Service,Negative,2023-05-16
+3312118,9778782281,63025744,3,"Average experience, could improve.",Product Quality,Neutral,2023-04-14
+4526565,2155491764,77869660,1,Items were missing from my order.,Product Quality,Negative,2024-08-29
+5644836,9640662474,74761384,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-04-09
+8133334,3612128358,8513589,3,The packaging was poor.,App Experience,Negative,2024-04-24
+7593475,56705032,63060947,4,"It was okay, nothing special.",App Experience,Neutral,2023-11-16
+3360819,6500458984,35912599,3,"Average experience, could improve.",Customer Service,Neutral,2023-11-08
+9465932,5868326481,37556526,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-03-15
+1525480,1230061693,11616535,4,"It was okay, nothing special.",Delivery,Neutral,2023-06-15
+7941313,9590518103,62323608,4,Very fresh and well-packaged.,App Experience,Positive,2024-03-01
+2007716,4903544026,57331847,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-05-11
+4112206,8561203503,6390687,4,Will definitely order again.,Customer Service,Positive,2024-04-14
+7592648,5952886441,16420489,2,Very disappointed with the quality.,Delivery,Negative,2024-03-12
+5993416,7112725384,21658322,2,Not worth the price I paid.,Delivery,Negative,2024-02-10
+8571174,5421697986,95971469,4,Great prices and fast delivery!,Delivery,Positive,2023-05-26
+6995063,8702642032,23676689,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2023-08-22
+7625401,8560951754,954629,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-05-17
+5228421,4285784267,82169898,5,Highly recommended!,App Experience,Positive,2024-04-15
+9603606,7013612817,22036818,4,Very fresh and well-packaged.,Customer Service,Positive,2023-09-09
+2257268,7087151227,49795571,1,Not worth the price I paid.,App Experience,Negative,2023-11-26
+1325935,9043955242,92123198,5,"Overall good experience, thank you!",App Experience,Positive,2024-04-13
+9213988,4249345096,81346291,3,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2023-05-31
+1228688,4864829217,26521850,3,Delivery was late and I was unhappy.,Product Quality,Negative,2023-09-19
+1967173,2109203997,40277444,1,I had a bad experience.,App Experience,Negative,2024-05-04
+9824318,8187201830,82529927,4,"Overall good experience, thank you!",Product Quality,Positive,2024-04-30
+756153,8018695018,68419593,4,"Excellent quality, will buy again!",Delivery,Positive,2023-05-04
+9872966,7682359398,36833857,3,The product met my expectations.,Customer Service,Neutral,2024-09-15
+2094700,3585105627,41168392,4,Customer service was very helpful.,Delivery,Positive,2024-10-10
+6878301,7655293952,23348269,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-02-16
+9831534,2858966982,77214094,3,I had a bad experience.,App Experience,Negative,2024-04-25
+2137564,7311621328,30891209,5,"Excellent quality, will buy again!",Product Quality,Positive,2024-04-07
+6397824,5050919809,46885873,3,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-05-13
+4387983,2758734705,54797119,3,Not worth the price I paid.,App Experience,Negative,2023-08-02
+7067800,2914506024,31940833,2,Not worth the price I paid.,App Experience,Negative,2024-02-27
+2324970,239830094,99627097,4,"Average experience, could improve.",Customer Service,Neutral,2023-08-17
+5935254,8851743592,70608515,4,"Average experience, could improve.",Product Quality,Neutral,2024-02-13
+5072671,6558001978,88520326,3,Taste was not as expected.,Product Quality,Negative,2024-02-19
+3829031,1668737869,69908484,5,"Excellent quality, will buy again!",Product Quality,Positive,2023-03-23
+3303179,3187042843,8651281,1,Delivery was late and I was unhappy.,Product Quality,Negative,2024-01-01
+5577431,2168808412,91382237,2,Delivery was late and I was unhappy.,Delivery,Negative,2023-05-23
+6016974,1454073903,89874335,1,Delivery was late and I was unhappy.,Delivery,Negative,2023-09-16
+9413424,7081192087,15529446,4,"Overall good experience, thank you!",App Experience,Positive,2023-07-29
+6316729,7629577899,23348269,4,The product met my expectations.,Customer Service,Neutral,2023-12-14
+2999329,755745232,3844290,4,"It was okay, nothing special.",App Experience,Neutral,2024-10-02
+4610920,2119346062,18259715,4,"Average experience, could improve.",Customer Service,Neutral,2023-07-03
+8893880,8341286014,31076002,1,Product was damaged during delivery.,Customer Service,Negative,2024-08-29
+2354752,9239241275,57291761,2,Customer service was not helpful.,Delivery,Negative,2024-02-07
+9925798,3901338038,63238941,5,Will definitely order again.,App Experience,Positive,2024-08-23
+5457202,2604772138,15144290,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-05-21
+4711738,409570377,12574626,1,Very disappointed with the quality.,Product Quality,Negative,2024-03-27
+1880170,5069426001,31940833,3,"Average experience, could improve.",Delivery,Neutral,2024-01-13
+8769084,6972292408,19682060,4,"It was okay, nothing special.",Delivery,Neutral,2023-11-16
+5483280,222955546,51661209,1,Customer service was not helpful.,App Experience,Negative,2023-09-27
+5076013,6392348668,1697604,2,Product was damaged during delivery.,Product Quality,Negative,2024-01-29
+4706710,7884745950,13585482,3,Items were missing from my order.,App Experience,Negative,2024-04-09
+6773414,5640741373,90298394,3,I had a bad experience.,Delivery,Negative,2024-05-10
+7575305,8459624382,64489709,4,"Delivery was fine, but the product could be better.",App Experience,Neutral,2023-08-22
+377799,1588828749,11540364,3,Taste was not as expected.,Customer Service,Negative,2023-11-17
+3919018,8178275820,55060796,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-04-05
+6325282,2864819888,9419030,2,Items were missing from my order.,Delivery,Negative,2024-04-19
+4662364,1893231742,51661209,4,Customer service was very helpful.,Product Quality,Positive,2024-10-19
+7804494,2990223879,72359843,5,Items were in perfect condition.,Product Quality,Positive,2023-08-11
+3267226,9456413999,32019725,4,Customer service was very helpful.,Customer Service,Positive,2023-08-26
+6976367,27296314,64562786,5,Will definitely order again.,Product Quality,Positive,2024-10-17
+6108696,4099108156,24144240,5,Highly recommended!,Delivery,Positive,2024-04-10
+5106195,3163611427,85074810,1,Items were missing from my order.,Delivery,Negative,2024-01-17
+3566669,361595059,70966268,5,Good selection of products.,Customer Service,Positive,2023-10-21
+6527098,5506485302,66655397,4,Highly recommended!,App Experience,Positive,2023-05-19
+5596356,955844536,4597433,4,"Average experience, could improve.",Customer Service,Neutral,2023-03-29
+1478542,8189879400,66427343,5,Customer service was very helpful.,Customer Service,Positive,2023-11-16
+4326983,581212790,21461764,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-06-29
+1396423,2538269668,48778633,3,The product met my expectations.,Product Quality,Neutral,2023-06-23
+6204921,3554645781,26227445,3,"Average experience, could improve.",Customer Service,Neutral,2024-04-25
+6766887,200000051,8632679,4,Very happy with the service!,Customer Service,Positive,2023-10-04
+4689320,486724008,12415659,4,"It was okay, nothing special.",Product Quality,Neutral,2024-07-12
+3713853,6120818381,34768050,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-05-02
+2527674,2529809156,71905368,5,"Excellent quality, will buy again!",Customer Service,Positive,2024-05-21
+8349855,2277864850,73377004,4,"Excellent quality, will buy again!",App Experience,Positive,2024-10-30
+9722025,6196321055,30788486,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-05-17
+2335450,192109127,82854537,4,Customer service was very helpful.,Delivery,Positive,2024-09-16
+6658998,9587315528,66440188,2,The order was incorrect.,Delivery,Negative,2024-08-07
+6506510,9320256091,32595806,4,Will definitely order again.,Customer Service,Positive,2024-01-11
+4382390,8395583761,1989720,4,Great prices and fast delivery!,App Experience,Positive,2024-08-04
+8538732,7094586913,82900175,3,Delivery was late and I was unhappy.,Product Quality,Negative,2023-10-01
+316860,9997121955,46623192,5,"Excellent quality, will buy again!",App Experience,Positive,2024-04-21
+3344920,1143763031,52075070,5,"Overall good experience, thank you!",App Experience,Positive,2024-08-09
+5832996,178737268,2164524,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2023-06-18
+1250410,4184037584,68419593,3,Items were missing from my order.,Customer Service,Negative,2023-10-15
+6086225,183165359,73098723,4,Very happy with the service!,Delivery,Positive,2023-05-24
+6100772,960728650,34526570,2,Delivery was late and I was unhappy.,App Experience,Negative,2023-04-16
+1718861,3528007192,52279849,3,"Average experience, could improve.",Product Quality,Neutral,2023-07-11
+5855840,7330672658,57474553,2,The order was incorrect.,Product Quality,Negative,2024-10-25
+7799885,7144611408,33280073,2,The order was incorrect.,Customer Service,Negative,2023-08-18
+6222962,489762747,19482392,3,Items were missing from my order.,Customer Service,Negative,2024-09-27
+5039264,7415490509,61015113,4,Will definitely order again.,Delivery,Positive,2023-07-08
+5359166,4028432722,77397957,4,"Average experience, could improve.",Customer Service,Neutral,2024-05-21
+1094004,3577900599,28286754,4,Good selection of products.,Customer Service,Positive,2024-02-02
+7512447,6900876252,87984862,4,Items were in perfect condition.,Product Quality,Positive,2024-02-21
+8616443,7180810221,20940403,3,"It was okay, nothing special.",Delivery,Neutral,2023-09-10
+8808555,4065794921,85518832,5,"Excellent quality, will buy again!",Customer Service,Positive,2024-03-21
+6701233,7456088789,36737539,4,Very happy with the service!,Delivery,Positive,2023-04-09
+9548486,7857954356,76864442,4,The product met my expectations.,Delivery,Neutral,2024-01-20
+8993487,4903380842,71229024,1,The packaging was poor.,Delivery,Negative,2024-06-03
+2821305,4224700084,11478478,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-08-28
+7585732,7634516705,2058037,3,"It was okay, nothing special.",Customer Service,Neutral,2023-10-15
+7843030,8100314462,15345667,4,Very happy with the service!,App Experience,Positive,2024-02-10
+3144849,1905367587,93321933,4,"Average experience, could improve.",App Experience,Neutral,2023-11-05
+6378864,7733310993,10562528,3,Not worth the price I paid.,App Experience,Negative,2023-03-31
+4416255,5480656353,11446157,3,"Average experience, could improve.",Customer Service,Neutral,2024-03-05
+1816876,4128844410,76438648,4,Highly recommended!,Product Quality,Positive,2023-07-20
+2331161,7548844176,12088552,5,Will definitely order again.,App Experience,Positive,2023-05-12
+3232752,578811216,75739462,3,Delivery was late and I was unhappy.,Product Quality,Negative,2024-06-18
+7152755,3177552965,99231937,5,Will definitely order again.,Delivery,Positive,2024-05-17
+2079618,4189022307,21597477,3,Delivery was late and I was unhappy.,Delivery,Negative,2024-05-05
+9734476,5992338333,9738801,5,Items were in perfect condition.,Delivery,Positive,2023-04-03
+7711020,7590214417,69240186,3,"It was okay, nothing special.",App Experience,Neutral,2024-05-09
+2492010,5564338561,61226563,2,Taste was not as expected.,Delivery,Negative,2024-03-31
+6818847,5201172375,18199057,2,Taste was not as expected.,Product Quality,Negative,2024-01-07
+4863117,8792586840,91566278,3,The product met my expectations.,Customer Service,Neutral,2023-06-14
+1808084,2874220576,99734256,2,The order was incorrect.,Delivery,Negative,2023-10-04
+4666307,8361280131,28280172,5,Highly recommended!,App Experience,Positive,2024-09-21
+4768936,3736611791,6959437,4,"It was okay, nothing special.",Delivery,Neutral,2024-10-05
+8038970,1407304162,76970363,5,Highly recommended!,Product Quality,Positive,2023-03-31
+2479913,9434934993,92027021,2,Product was damaged during delivery.,Customer Service,Negative,2024-08-09
+4808332,7438342576,82585664,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-05-09
+4054276,1743268828,53332493,4,"Average experience, could improve.",Product Quality,Neutral,2024-05-02
+9779614,4622303035,55060796,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-08-03
+3324824,6770858376,39957741,5,Will definitely order again.,App Experience,Positive,2024-01-11
+5082750,4832392771,10038382,3,Customer service was not helpful.,Product Quality,Negative,2023-11-02
+9945845,3811318591,64940409,1,Product was damaged during delivery.,App Experience,Negative,2023-07-07
+9033997,9135272808,21701991,3,"Delivery was fine, but the product could be better.",App Experience,Neutral,2024-03-01
+1464580,5271947935,1601161,3,"It was okay, nothing special.",Customer Service,Neutral,2024-08-26
+4553406,2121652047,65815155,4,"Average experience, could improve.",App Experience,Neutral,2024-02-03
+7512998,1440606577,76917159,2,I had a bad experience.,Delivery,Negative,2024-04-30
+1143416,7672052920,20238921,1,Items were missing from my order.,App Experience,Negative,2023-12-07
+2738650,9410751894,44859592,4,The product met my expectations.,Product Quality,Neutral,2024-07-25
+6779760,3792751421,2414265,2,Very disappointed with the quality.,Product Quality,Negative,2024-08-11
+666838,7680297690,1705969,5,Very fresh and well-packaged.,App Experience,Positive,2024-02-12
+4172409,7039570964,68941950,5,Highly recommended!,Customer Service,Positive,2024-04-13
+6078994,3580915899,87954926,2,Product was damaged during delivery.,Product Quality,Negative,2023-10-23
+2978050,6172215120,87823209,3,Product was damaged during delivery.,App Experience,Negative,2024-06-03
+2545302,9505736584,63571453,5,Highly recommended!,Delivery,Positive,2024-06-04
+7629553,8453462258,2875442,3,"It was okay, nothing special.",Product Quality,Neutral,2024-02-10
+3289239,7346858138,16785724,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-11-22
+4580019,8396649871,2517955,5,Customer service was very helpful.,Delivery,Positive,2024-02-27
+118938,3508620293,40277444,1,The order was incorrect.,Product Quality,Negative,2023-08-03
+8415630,5453475937,1719710,2,Delivery was late and I was unhappy.,App Experience,Negative,2023-09-18
+4928993,1433129858,43256928,5,Very fresh and well-packaged.,App Experience,Positive,2024-05-27
+9109825,3508992095,32293017,3,Customer service was not helpful.,App Experience,Negative,2023-12-09
+4743169,7232692149,899941,4,Very happy with the service!,Customer Service,Positive,2023-12-01
+7602011,5352265711,75928073,3,The order was incorrect.,Customer Service,Negative,2024-02-29
+6131863,2836701831,62323608,2,Taste was not as expected.,App Experience,Negative,2024-06-13
+9317864,9039495201,25770577,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-03-27
+1347524,4540271027,23126356,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-05-14
+7303951,2120299901,28499191,4,"Average experience, could improve.",Delivery,Neutral,2024-06-12
+3869991,1292986566,47503133,4,"It was okay, nothing special.",App Experience,Neutral,2023-07-12
+3189037,8542325207,9573071,1,I had a bad experience.,Product Quality,Negative,2024-07-17
+9788368,7882742057,32293017,4,Will definitely order again.,Delivery,Positive,2024-07-26
+3557986,7703854141,86483673,4,"Excellent quality, will buy again!",Customer Service,Positive,2024-05-13
+4476377,5628497118,50229203,4,"It was okay, nothing special.",App Experience,Neutral,2024-10-24
+8149792,5130838561,10524732,4,"Average experience, could improve.",Delivery,Neutral,2023-07-26
+3759920,4434464045,7591711,3,The order was incorrect.,Customer Service,Negative,2023-09-22
+7557691,6126334783,6150721,3,Very disappointed with the quality.,Customer Service,Negative,2024-07-03
+206837,6904233594,65514005,3,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-08-09
+620534,7402125753,12500465,5,Good selection of products.,Delivery,Positive,2023-11-01
+4120305,3192177869,59252433,3,Very disappointed with the quality.,Customer Service,Negative,2024-08-10
+3362357,4099185509,22047134,3,The product met my expectations.,Delivery,Neutral,2024-01-24
+4267888,8997788831,72495274,1,The packaging was poor.,Delivery,Negative,2023-03-23
+9135740,924888012,79298972,5,Highly recommended!,Delivery,Positive,2024-03-10
+4450869,6671181961,50968312,5,Very fresh and well-packaged.,Customer Service,Positive,2023-10-13
+6614535,864290652,57392064,3,"It was okay, nothing special.",Customer Service,Neutral,2023-10-30
+3734391,1714709914,86067293,4,Very fresh and well-packaged.,Customer Service,Positive,2024-09-10
+5829925,5415454466,79369660,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-07-09
+3977347,9102648124,81533356,4,"Average experience, could improve.",Delivery,Neutral,2024-01-06
+1801673,5383261788,34588087,4,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2023-10-18
+6793875,4378877600,46989310,1,Very disappointed with the quality.,Product Quality,Negative,2023-11-27
+9893663,6704234561,51833636,4,Items were in perfect condition.,Delivery,Positive,2024-01-03
+3514343,7346145952,96629258,4,"Nothing to complain about, but nothing exceptional.",Customer Service,Neutral,2024-03-12
+5737400,2470025903,81420960,2,Not worth the price I paid.,App Experience,Negative,2024-06-06
+6220082,4356959622,38709137,3,The order was incorrect.,Delivery,Negative,2024-01-16
+3941682,6409437174,3399251,4,"Average experience, could improve.",Product Quality,Neutral,2023-12-06
+1326262,3836073957,54952806,3,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2023-07-16
+6455947,739434870,1603358,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-09-05
+5710913,1456792223,80875034,3,"It was okay, nothing special.",Customer Service,Neutral,2024-08-13
+2558717,4748284156,38969732,3,Customer service was not helpful.,Delivery,Negative,2023-09-18
+2920138,4339850858,16230299,5,"Overall good experience, thank you!",Delivery,Positive,2023-10-25
+198798,8209051735,69416782,3,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-02-13
+5059034,7270469981,22210238,2,Customer service was not helpful.,App Experience,Negative,2023-07-28
+2062790,9710106935,14458150,4,The product met my expectations.,Delivery,Neutral,2023-04-17
+4950490,7689275881,54580166,3,"Average experience, could improve.",Delivery,Neutral,2024-02-03
+4541842,1923226423,39042103,3,"It was okay, nothing special.",Product Quality,Neutral,2024-07-28
+9804949,9618593702,29451600,3,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2024-03-31
+3754335,5566617391,81822935,4,Customer service was very helpful.,Delivery,Positive,2024-08-21
+8178959,7971819985,48511124,5,Good selection of products.,Customer Service,Positive,2024-04-15
+2361738,1793847102,93563435,3,Delivery was late and I was unhappy.,Customer Service,Negative,2024-09-09
+1109573,2407168640,78254569,5,Very fresh and well-packaged.,App Experience,Positive,2024-07-25
+6928781,8322028211,54952806,3,The product met my expectations.,Customer Service,Neutral,2023-11-04
+4442615,2567996236,81584486,5,Very fresh and well-packaged.,Customer Service,Positive,2023-10-31
+2304492,2721433550,58873572,4,Items were in perfect condition.,Delivery,Positive,2023-06-07
+656832,7269785858,47939657,4,"Nothing to complain about, but nothing exceptional.",Product Quality,Neutral,2024-08-04
+8224785,4723165081,29562254,3,"Average experience, could improve.",Product Quality,Neutral,2024-02-02
+4508722,9026783092,60385293,1,The packaging was poor.,App Experience,Negative,2023-10-09
+9289593,5682081545,57340963,5,Very fresh and well-packaged.,Delivery,Positive,2024-07-11
+354518,5750245858,41146001,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-04-07
+2831845,9091960039,13455530,3,Product was damaged during delivery.,Product Quality,Negative,2024-02-11
+8390508,6494708839,25595836,5,"Excellent quality, will buy again!",App Experience,Positive,2023-06-18
+4780931,8297255359,56764791,4,Very happy with the service!,Product Quality,Positive,2023-06-26
+8673081,3968840556,93723634,4,Great prices and fast delivery!,App Experience,Positive,2024-09-09
+6005487,2438302298,77862447,3,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-04-24
+6593393,3449083612,91382237,4,Great prices and fast delivery!,Delivery,Positive,2023-11-10
+4858394,6556180328,10562528,2,Product was damaged during delivery.,Delivery,Negative,2024-06-03
+9997264,5953426781,79135318,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-12-10
+2769312,3441102335,12077371,3,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2023-11-04
+738205,6110446321,78412820,3,Items were missing from my order.,App Experience,Negative,2024-10-27
+2793466,1921412688,12338529,2,Product was damaged during delivery.,Product Quality,Negative,2023-10-04
+1014391,3159133564,81541985,4,"It was okay, nothing special.",Delivery,Neutral,2023-08-05
+1383207,3014319697,28428852,3,"Average experience, could improve.",App Experience,Neutral,2023-08-27
+3285644,3287815959,73061709,4,"It was okay, nothing special.",Delivery,Neutral,2024-08-09
+5396639,5533955218,38969732,3,"It was okay, nothing special.",App Experience,Neutral,2024-06-20
+4852214,8682172393,97141762,3,"Average experience, could improve.",Delivery,Neutral,2024-10-15
+5623901,9742461226,34095555,4,"It was okay, nothing special.",Customer Service,Neutral,2024-01-01
+8142511,1530472691,82169898,3,"It was okay, nothing special.",Product Quality,Neutral,2024-08-09
+141849,79029185,39645619,2,Product was damaged during delivery.,App Experience,Negative,2024-06-06
+7421626,4486349175,45481936,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-04-20
+5606625,9628463148,12814732,5,"Excellent quality, will buy again!",Product Quality,Positive,2024-08-25
+834707,5486433396,9278983,4,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-01-20
+2074845,3381573131,67386193,1,Delivery was late and I was unhappy.,Delivery,Negative,2024-07-16
+9816353,5211751826,77768189,1,Not worth the price I paid.,Customer Service,Negative,2023-08-31
+7955568,1275637731,20148223,1,Product was damaged during delivery.,Customer Service,Negative,2023-12-21
+8340197,2817281674,73869823,3,The product met my expectations.,Delivery,Neutral,2023-09-16
+8446406,5461546808,21948041,5,Good selection of products.,App Experience,Positive,2023-12-21
+1649092,8674445072,50080663,1,The packaging was poor.,Product Quality,Negative,2024-08-04
+2355944,8638050442,52770036,4,"Delivery was fine, but the product could be better.",Delivery,Neutral,2023-11-16
+4530836,9202469009,37362180,5,Very fresh and well-packaged.,Delivery,Positive,2023-11-13
+3666835,6686839282,71615827,3,Delivery was late and I was unhappy.,Customer Service,Negative,2023-07-24
+2712264,7322044533,48730063,3,The product met my expectations.,Customer Service,Neutral,2023-10-14
+2093186,485687952,8228843,3,Delivery was late and I was unhappy.,Product Quality,Negative,2023-03-26
+1291061,8396250231,46088132,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2024-02-26
+9204348,4722653990,95428692,4,"Nothing to complain about, but nothing exceptional.",Delivery,Neutral,2023-07-19
+8804364,3286177534,10225164,3,The product met my expectations.,Delivery,Neutral,2023-06-25
+7351543,8812616740,61982521,4,Customer service was very helpful.,Delivery,Positive,2023-06-26
+9777731,8281093933,67277562,3,"It was okay, nothing special.",Customer Service,Neutral,2024-02-18
+1464064,9458183390,88203688,3,Taste was not as expected.,Delivery,Negative,2023-03-17
+6647320,4052544342,58214883,4,"Excellent quality, will buy again!",Product Quality,Positive,2024-04-30
+1816046,1286123100,45659330,3,The product met my expectations.,App Experience,Neutral,2023-12-31
+5118736,148408710,60565603,3,The product met my expectations.,Product Quality,Neutral,2024-01-01
+6368426,2272892659,24308515,3,The order was incorrect.,App Experience,Negative,2023-07-26
+5156321,1282422181,188838,3,Very disappointed with the quality.,App Experience,Negative,2024-02-19
+4497966,2356483296,49529811,4,Great prices and fast delivery!,Product Quality,Positive,2023-07-25
+7265679,1423646541,48730063,3,Taste was not as expected.,Product Quality,Negative,2023-12-10
+5307842,6860925755,14272050,5,"Excellent quality, will buy again!",Customer Service,Positive,2023-09-29
+3024438,7155177625,2566268,4,The product met my expectations.,Customer Service,Neutral,2024-08-26
+109426,9157217130,8073518,5,Highly recommended!,App Experience,Positive,2023-06-18
+6980950,685688121,60371334,3,"Nothing to complain about, but nothing exceptional.",App Experience,Neutral,2023-10-27
+710971,2384153985,30285217,4,"Overall good experience, thank you!",Product Quality,Positive,2023-10-09
+2354061,9064682961,17597449,4,The product met my expectations.,Customer Service,Neutral,2024-07-04
+9983423,2592923105,78806824,3,The packaging was poor.,Customer Service,Negative,2023-04-23
+7333093,2401282648,21425168,3,"Average experience, could improve.",Product Quality,Neutral,2023-08-10
+7907633,1045621584,85340038,3,"Average experience, could improve.",App Experience,Neutral,2023-12-19
+5588336,4754258275,10019218,3,Very disappointed with the quality.,Delivery,Negative,2023-09-16
+3569701,8790217194,38244021,4,"Delivery was fine, but the product could be better.",Customer Service,Neutral,2024-03-25
+772991,2577064886,63948546,3,"Delivery was fine, but the product could be better.",Product Quality,Neutral,2024-06-07
+2468637,7143278295,50557979,5,Great prices and fast delivery!,Product Quality,Positive,2024-02-13
+1207954,3012496270,27604184,4,The product met my expectations.,Customer Service,Neutral,2023-04-06
+7346559,3522645150,22483684,4,"Excellent quality, will buy again!",Product Quality,Positive,2023-05-16
+2457038,3749174258,38902193,4,Good selection of products.,Product Quality,Positive,2024-02-13
+5980855,4295420935,97185284,3,The product met my expectations.,Product Quality,Neutral,2024-09-04
+2957464,4741294126,66354642,4,Very happy with the service!,App Experience,Positive,2024-09-05
+4641545,9510912773,9274874,4,"It was okay, nothing special.",Delivery,Neutral,2023-05-07
+1011746,3654075570,81906973,1,Taste was not as expected.,App Experience,Negative,2023-06-25
+366447,3666182849,63793401,2,The order was incorrect.,App Experience,Negative,2024-11-03

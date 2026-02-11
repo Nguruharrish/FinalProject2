@@ -1,0 +1,81 @@
+product_id,product_name,category,brand,price,mrp,margin_percentage,shelf_life_days,min_stock_level,max_stock_level
+954722,Ice Cream,Instant & Frozen Food,Mohan-Virk,616.45,1027.42,40,180,11,58
+82484,Baby Food,Baby Care,Mallick PLC,914.88,1306.97,30,365,12,73
+70969,Carrots,Fruits & Vegetables,Mohan Group,631.7,842.27,25,3,25,96
+876139,Pulses,Grocery & Staples,Cherian-Dara,415.75,489.12,15,365,14,83
+131937,Frozen Pizza,Instant & Frozen Food,"Varkey, Devi and Ganguly",287.81,479.68,40,180,18,68
+336847,Toilet Cleaner,Household Care,"Dayal, Mammen and More",936.98,1249.31,25,365,17,55
+757274,Pet Treats,Pet Care,"Minhas, Kapoor and Sethi",98.32,151.26,35,365,27,95
+354409,Pulses,Grocery & Staples,Bose-Pandit,325.08,382.45,15,365,24,60
+217710,Eggs,Dairy & Breakfast,Rout-Sarna,58.59,73.24,20,7,19,53
+313754,Biscuits,Snacks & Munchies,"Swaminathan, Mahal and Dara",136.6,210.15,35,90,25,67
+721521,Rice,Grocery & Staples,"Ramanathan, Agarwal and Baria",417.39,491.05,15,365,20,72
+991434,Cookies,Snacks & Munchies,Mital-Oza,237.62,365.57,35,90,12,87
+832348,Biscuits,Snacks & Munchies,Jani-Ram,831.43,1279.12,35,90,10,79
+753354,Shampoo,Personal Care,Sant-Mahajan,423.56,651.63,35,365,20,52
+952124,Onions,Fruits & Vegetables,"Wali, Sood and Bala",127.08,169.44,25,3,15,50
+563740,Chips,Snacks & Munchies,Mann-Kapadia,96.33,148.2,35,90,20,61
+9436,Toothpaste,Personal Care,Naidu PLC,88.43,136.05,35,365,19,76
+385113,Lotion,Personal Care,"Sampath, Mane and Mody",816.38,1255.97,35,365,21,50
+654623,Chips,Snacks & Munchies,Pradhan and Sons,422.14,649.45,35,90,18,76
+491314,Ice Cream,Instant & Frozen Food,Banerjee Inc,973.44,1622.4,40,180,11,71
+328457,Mango Drink,Cold Drinks & Juices,Hayre-Shere,858.57,1226.53,30,180,12,76
+34186,Mangoes,Fruits & Vegetables,Mandal-Kar,925.65,1234.2,25,3,27,74
+679321,Cola,Cold Drinks & Juices,Khurana-Dewan,738.46,1054.94,30,180,20,68
+140154,Shampoo,Personal Care,Malhotra LLC,171.2,263.38,35,365,24,59
+689769,Frozen Vegetables,Instant & Frozen Food,Kothari-Datta,46.62,77.7,40,180,17,51
+891833,Curd,Dairy & Breakfast,Mani PLC,493.19,616.49,20,7,11,69
+953175,Baby Food,Baby Care,Sehgal-Nagarajan,225.21,321.73,30,365,11,73
+799952,Cheese,Dairy & Breakfast,Padmanabhan-Virk,922.64,1153.3,20,7,13,66
+600767,Toothpaste,Personal Care,Balan Group,722.42,1111.42,35,365,22,68
+306177,Frozen Biryani,Instant & Frozen Food,Som Inc,769.24,1282.07,40,180,11,54
+500633,Cereal,Dairy & Breakfast,Trivedi-Ahluwalia,154.5,193.12,20,7,24,87
+644847,Salt,Grocery & Staples,"Jhaveri, Kata and Kapur",622.81,732.72,15,365,24,52
+222892,Tomatoes,Fruits & Vegetables,Ramakrishnan-Ghose,869.22,1158.96,25,3,28,88
+771228,Pet Treats,Pet Care,Raja and Sons,83.18,127.97,35,365,25,73
+820541,Toilet Cleaner,Household Care,"Borde, Peri and Upadhyay",576.22,768.29,25,365,19,71
+60619,Iced Tea,Cold Drinks & Juices,Bhasin LLC,726.41,1037.73,30,180,10,97
+606256,Frozen Biryani,Instant & Frozen Food,Agate Ltd,369.28,615.47,40,180,16,57
+397973,Bananas,Fruits & Vegetables,"Wable, Randhawa and Mutti",728.73,971.64,25,3,27,82
+367391,Baby Wipes,Baby Care,Talwar and Sons,939.55,1342.21,30,365,18,52
+692985,Pulses,Grocery & Staples,"Wable, Sankaran and Hari",197.39,232.22,15,365,30,86
+473929,Carrots,Fruits & Vegetables,"Bhardwaj, Bhatia and Deshmukh",440.19,586.92,25,3,19,70
+667163,Orange Juice,Cold Drinks & Juices,Palla LLC,441.2,630.29,30,180,25,72
+604184,Toilet Cleaner,Household Care,"Gaba, Sodhi and Choudhary",397.55,530.07,25,365,24,84
+784673,Dog Food,Pet Care,Ramanathan Group,491.39,755.98,35,365,21,84
+34200,Lotion,Personal Care,Munshi-Grewal,319.8,492.0,35,365,19,75
+681063,Mango Drink,Cold Drinks & Juices,Dass and Sons,321.28,458.97,30,180,20,91
+36412,Dish Soap,Household Care,Muni-Shankar,397.68,530.24,25,365,27,92
+349294,Onions,Fruits & Vegetables,Ganesan Ltd,934.75,1246.33,25,3,25,70
+992178,Pain Reliever,Pharmacy,Basu and Sons,632.43,790.54,20,365,16,89
+734789,Popcorn,Snacks & Munchies,"Chaudhari, Pant and Singh",395.82,608.95,35,90,22,66
+760828,Pet Treats,Pet Care,"Khurana, Khosla and Yohannan",563.45,866.85,35,365,23,93
+566052,Pain Reliever,Pharmacy,"Apte, Soman and Raju",87.3,109.12,20,365,14,53
+888807,Bread,Dairy & Breakfast,Arya Group,230.58,288.23,20,7,13,91
+677169,Cough Syrup,Pharmacy,Char-Divan,261.03,326.29,20,365,12,77
+131136,Salt,Grocery & Staples,Deshpande-Rama,37.8,44.47,15,365,29,95
+697683,Toilet Cleaner,Household Care,"Murty, Varghese and Saxena",123.74,164.99,25,365,14,82
+837480,Cough Syrup,Pharmacy,Edwin and Sons,217.4,271.75,20,365,22,82
+847349,Potatoes,Fruits & Vegetables,Chhabra-Agrawal,781.08,1041.44,25,3,26,69
+673058,Cough Syrup,Pharmacy,Balan-Madan,765.76,957.2,20,365,30,94
+602241,Nuts,Snacks & Munchies,Bahl-Pau,976.55,1502.38,35,90,12,75
+196719,Bananas,Fruits & Vegetables,Yogi Group,217.5,290.0,25,3,15,91
+661577,Cat Food,Pet Care,Majumdar PLC,720.95,1109.15,35,365,28,95
+564692,Cat Food,Pet Care,"Krishna, Bail and Dyal",215.65,331.77,35,365,25,82
+951463,Pet Treats,Pet Care,Balakrishnan-Kaur,787.4,1211.38,35,365,16,82
+652118,Frozen Biryani,Instant & Frozen Food,Agate and Sons,22.04,36.73,40,180,19,55
+319388,Orange Juice,Cold Drinks & Juices,D’Alia-Dey,657.8,939.71,30,180,26,56
+378676,Orange Juice,Cold Drinks & Juices,Baral-Kamdar,881.42,1259.17,30,180,19,65
+863930,Shampoo,Personal Care,"Sathe, Agarwal and Dhar",242.57,373.18,35,365,26,72
+613942,Pet Treats,Pet Care,"Dyal, Saraf and Goel",545.0,838.46,35,365,28,72
+284460,Potatoes,Fruits & Vegetables,"Ramakrishnan, Anand and Khare",505.95,674.6,25,3,21,85
+317242,Pulses,Grocery & Staples,Rastogi Group,198.15,233.12,15,365,22,63
+679284,Cough Syrup,Pharmacy,Pant LLC,877.89,1097.36,20,365,28,95
+952168,Popcorn,Snacks & Munchies,"Krishnamurthy, Sibal and Das",236.95,364.54,35,90,28,79
+491521,Nuts,Snacks & Munchies,Karpe Inc,556.35,855.92,35,90,28,98
+154179,Pain Reliever,Pharmacy,"Barad, Devi and Andra",582.87,728.59,20,365,10,59
+455083,Butter,Dairy & Breakfast,Dutta Inc,959.01,1198.76,20,7,29,63
+712307,Orange Juice,Cold Drinks & Juices,Chana LLC,264.89,378.41,30,180,16,73
+63769,Lotion,Personal Care,Dalal-Shan,878.07,1350.88,35,365,27,69
+67197,Butter,Dairy & Breakfast,Shetty-Bora,552.2,690.25,20,7,20,79
+26060,Vitamins,Pharmacy,Shah and Sons,342.94,428.67,20,365,25,57
